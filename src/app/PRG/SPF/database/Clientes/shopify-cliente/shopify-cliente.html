@@ -1,0 +1,88 @@
+<p-toast />
+<p-confirmDialog [style]="{ maxWidth: '480px' }">
+    <ng-template #message let-message>
+        <span [innerHTML]="message.message"></span>
+    </ng-template>
+</p-confirmDialog>
+
+<p-dialog #shopifyModal header="Buscar y Actualizar Cliente en Shopify" [visible]="isVisible()"
+    (visibleChange)="updateVisible($event)" [modal]="true" [maximizable]="true" [draggable]="false" [resizable]="false"
+    [style]="{ width: '90vw', maxWidth: '800px' }">
+
+    <div class="row g-3 align-items-end mb-4 mt-1">
+        <div class="col-12 col-md-3">
+            <label class="form-label fw-bold">País</label>
+            <p-select [options]="paises" [ngModel]="paisSeleccionado()" (ngModelChange)="paisSeleccionado.set($event)"
+                [style]="{'width': '100%'}" appendTo="body"></p-select>
+        </div>
+        <div class="col-12 col-md-6">
+            <label for="emailShopifySearch" class="form-label fw-bold">Email a Buscar en Shopify</label>
+            <input pInputText type="email" id="emailShopifySearch" class="w-100" [ngModel]="emailBusqueda()"
+                (ngModelChange)="emailBusqueda.set($event)" placeholder="Ej: cliente@correo.com"
+                (keydown.enter)="$event.preventDefault(); buscarClienteShopify()" autofocus />
+        </div>
+        <div class="col-12 col-md-3">
+            <p-button label="Buscar en Shopify" icon="pi pi-search" (onClick)="buscarClienteShopify()"
+                [loading]="loadingBusqueda()" severity="info" styleClass="w-100" />
+        </div>
+    </div>
+
+    @if (clienteEncontrado()) {
+    <hr class="mt-0 mb-4">
+    <div class="card bg-light border-0 mb-4 p-3 shadow-sm">
+        <h5 class="mb-3 text-primary"><i class="pi pi-user me-2"></i>Datos del Cliente en Shopify</h5>
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <span class="d-block fw-semibold text-muted mb-1">ID Shopify</span>
+                <span class="fs-5 fw-bold">{{ shopifyIdSeleccionado() }}</span>
+            </div>
+            <div class="col-12 col-md-4">
+                <span class="d-block fw-semibold text-muted mb-1">Email Shopify</span>
+                <span class="fs-5">{{ clienteEncontrado().email || clienteEncontrado().defaultEmailAddress?.emailAddress
+                    || 'N/A' }}</span>
+            </div>
+            <div class="col-12 col-md-4">
+                <span class="d-block fw-semibold text-muted mb-1">Nombre (firstName)</span>
+                <span class="fs-5">{{ clienteEncontrado().firstName || clienteEncontrado().first_name ||
+                    clienteEncontrado().name || 'N/A' }}</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card border border-warning mb-3">
+        <div class="card-header bg-warning-subtle text-warning-emphasis fw-bold">
+            <i class="pi pi-pencil me-2"></i>Actualizar Cliente
+        </div>
+        <div class="card-body">
+            <div class="row g-3">
+                <div class="col-12 col-md-4">
+                    <label for="nuevoFirstName" class="form-label fw-semibold">Primer Nombre en Shopify</label>
+                    <input pInputText type="text" id="nuevoFirstName" class="w-100" [ngModel]="nuevoFirstName()"
+                        (ngModelChange)="nuevoFirstName.set($event)" placeholder="Ej: Juan" />
+                    <small class="text-muted">Si se deja en blanco no se actualizará.</small>
+                </div>
+                <div class="col-12 col-md-4">
+                    <label for="nuevoLastName" class="form-label fw-semibold">Apellido en Shopify</label>
+                    <input pInputText type="text" id="nuevoLastName" class="w-100" [ngModel]="nuevoLastName()"
+                        (ngModelChange)="nuevoLastName.set($event)" placeholder="Ej: Perez" />
+                    <small class="text-muted">Si se deja en blanco no se actualizará.</small>
+                </div>
+                <div class="col-12 col-md-4">
+                    <label for="nuevoCodcli" class="form-label fw-semibold">Nuevo Código Cliente (CODCLI)</label>
+                    <input pInputText type="text" id="nuevoCodcli" class="w-100" [ngModel]="nuevoCodcli()"
+                        (ngModelChange)="nuevoCodcli.set($event)" placeholder="Ej: 48500" />
+                    <small class="text-muted d-block mt-1">Si se deja en blanco no se actualizará.
+                        @if (maxCodcli() !== null) { <span class="text-primary fw-bold ms-1">Último CODCLI: {{
+                            maxCodcli() }}</span> }
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-end mt-4">
+        <p-button label="Ejecutar Actualización" icon="pi pi-save" (onClick)="confirmarActualizacion()"
+            [loading]="loadingActualizacion()" severity="warn" />
+    </div>
+    }
+</p-dialog>

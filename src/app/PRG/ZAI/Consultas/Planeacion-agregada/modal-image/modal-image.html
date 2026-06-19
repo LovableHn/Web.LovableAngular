@@ -1,0 +1,29 @@
+<p-dialog header="Imágenes del Estilo: {{ datos()?.estilo }}" [visible]="isVisible()"
+  (visibleChange)="updateVisible($event)" [modal]="true" [style]="{width: '90vw', maxWidth: '1200px'}"
+  [draggable]="false" [resizable]="false" styleClass="image-modal-dialog">
+
+  <div class="modal-content">
+    @if (loading()) {
+    <div class="loading-container">
+      <p>Cargando imágenes...</p>
+    </div>
+    } @else if (error()) {
+    <div class="error-container">
+      <p>{{ error() }}</p>
+    </div>
+    } @else if (images().length > 0) {
+    <p-carousel [value]="images()" [numVisible]="1" [numScroll]="1" [circular]="true" [autoplayInterval]="0"
+      [responsiveOptions]="responsiveOptions">
+      <ng-template let-image #item>
+        <div class="carousel-item">
+          <img [src]="image" [alt]="'Imagen del estilo ' + datos()?.estilo" class="carousel-image" />
+        </div>
+      </ng-template>
+    </p-carousel>
+    } @else {
+    <div class="no-images-container">
+      <p>No hay imágenes disponibles para este estilo.</p>
+    </div>
+    }
+  </div>
+</p-dialog>

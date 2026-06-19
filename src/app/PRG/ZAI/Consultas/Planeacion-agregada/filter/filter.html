@@ -1,0 +1,119 @@
+<p-button (onClick)="showDialog()" icon="pi pi-share-alt" label="Filtro" severity="contrast" />
+<p-dialog header="Filtros" [(visible)]="visible" modal [style]="{ width: '110rem' }" position="top">
+    <div class="row gy-2">
+        @for (item of marcas(); track $index) {
+        <div class="col-12">
+            <p-selectButton [options]="item" [(ngModel)]="marcaSeleccionada" optionLabel="label" aria-labelledby="basic"
+                fluid>
+                <ng-template #item let-item>
+                    <div class="text-center select-button-size">
+                        @if(item.src !== ""){
+                        <img [src]="item.src" [alt]="item.label" class="img-fluid rounded ">
+                        }
+                        <strong class="select-button-label">{{item.label}}</strong>
+                    </div>
+                </ng-template>
+            </p-selectButton>
+        </div>
+        }
+    </div>
+    <div class="row g-2 mt-1">
+
+        <div class="col-3">
+            <label for="formato" class="form-label">Formato de Reportes</label> <br>
+            <p-select [options]="formatoReportes()" [(ngModel)]="formatoReportesSeleccionado" optionLabel="label"
+                placeholder="Select a City" class="w-full md:w-56" fluid />
+        </div>
+        <div class="col-3">
+            <label for="planeacion" class="form-label">Planeacion Agregada</label><br>
+            <p-select [options]="planeacionAgregada()" [(ngModel)]="planeacionAgregadaSeleccionado" optionLabel="label"
+                placeholder="Select a City" class="w-full md:w-56" fluid />
+        </div>
+        <div class="col-3">
+            <label for="analisis" class="form-label">Analisis Estadistico</label><br>
+            <p-select [options]="analisisEstadistico()" [(ngModel)]="analisisEstadisticoSeleccionado"
+                optionLabel="label" placeholder="Select a City" class="w-full md:w-56" fluid />
+        </div>
+        <div class="col-3">
+            <label for="direccion" class="form-label">Dirección</label><br>
+            <p-selectbutton [options]="direcciones()" [(ngModel)]="direccionSeleccionada" optionLabel="label" fluid>
+                <ng-template pTemplate="item" let-item>
+                    @if (item.value === "1") {
+                    <i class="pi pi-arrow-up" pTooltip="Ascendente" tooltipPosition="top"></i>
+                    } @else if (item.value === "2") {
+                    <i class="pi pi-arrow-down" pTooltip="Descendente" tooltipPosition="top"></i>
+                    }
+                </ng-template>
+            </p-selectbutton>
+        </div>
+    </div>
+    <div class="row g-2 mt-1">
+        <div class="col-5th">
+            <label for="tipoInventario" class="form-label">Tipo de Inventario</label>
+            <div class="form-control">
+                @for (tipoinv of tipoInventario(); track $index) {
+                <div class="field-checkbox">
+                    <p-radiobutton inputId="{{`TI`+tipoinv.value}}" name="tipoInventario" [value]="tipoinv"
+                        [(ngModel)]="tipoInventarioSeleccionado" />
+                    <label for="{{`TI`+tipoinv.value}}" class="ml-2">{{ tipoinv.label }}</label>
+                </div>
+                }
+            </div>
+        </div>
+        <div class="col-5th">
+            <label for="clasificacion" class="form-label">Clasificacion</label>
+            <div class="form-control">
+                @for (clasific of clasificacion(); track $index) {
+                <div class="field-checkbox">
+                    <p-radiobutton inputId="{{`CL`+clasific.value}}" name="clasificacion" [value]="clasific"
+                        [(ngModel)]="clasificacionSeleccionado" />
+                    <label for="{{`CL`+clasific.value}}" class="ml-2">{{ clasific.label }}</label>
+                </div>
+                }
+            </div>
+        </div>
+        <div class="col-5th">
+            <label for="ordenarPor" class="form-label">Ordenar Por</label>
+            <div class="form-control" style="padding-bottom: 30px;">
+                @for (ordPor of ordenarPor(); track $index) {
+                <div class="field-checkbox">
+                    <p-radiobutton inputId="{{`OP` + ordPor.value}}" name="ordenarPor" [value]="ordPor"
+                        [(ngModel)]="ordenarPorSeleccionado" />
+                    <label for="{{`OP` + ordPor.value}}" class="ml-2">{{ ordPor.label }}</label>
+                </div>
+                }
+            </div>
+        </div>
+        <div class="col-5th">
+            <label for="filtrarPor" class="form-label">Filtrar Por</label>
+            <div class="form-control">
+                @for (filPor of filtrarPor(); track $index) {
+                <div class="field-checkbox">
+                    <p-radiobutton inputId="{{`FP` + filPor.value}}" name="filtrarPor" [value]="filPor"
+                        [(ngModel)]="filtrarPorSeleccionado" />
+                    <label for="{{`FP` + filPor.value}}" class="ml-2">{{ filPor.label }}</label>
+                </div>
+                }
+            </div>
+        </div>
+        <div class="col-5th">
+            <label for="noReprogramable" class="form-label">No Reprogramable</label>
+            <div class="form-control">
+                @for (noRep of noReprogramable(); track $index) {
+                <div class="field-checkbox">
+                    <p-radiobutton inputId="{{`NR` + noRep.value}}" name="noReprogramable" [value]="noRep"
+                        [(ngModel)]="noReprogramableSeleccionado" />
+                    <label for="{{`NR` + noRep.value}}" class="ml-2">{{ noRep.label }}</label>
+                </div>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="d-flex justify-content-end mt-2 gap-2">
+        <p-button label="Resetear Filtros" [text]="true" severity="secondary" icon="pi pi-refresh"
+            (onClick)="resetearFiltros()">
+        </p-button>
+        <p-button label="Filtrar" [text]="true" (onClick)="filtrar()">
+        </p-button>
+    </div>
+</p-dialog>

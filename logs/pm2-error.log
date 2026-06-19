@@ -1,0 +1,1343 @@
+2026-04-13 09:33:07 -06:00: uncaughtException ze {
+2026-04-13 09:33:07 -06:00:   headers: t {
+2026-04-13 09:33:07 -06:00:     headers: Map(13) {
+2026-04-13 09:33:07 -06:00:       'alt-svc' => [Array],
+2026-04-13 09:33:07 -06:00:       'cf-cache-status' => [Array],
+2026-04-13 09:33:07 -06:00:       'cf-ray' => [Array],
+2026-04-13 09:33:07 -06:00:       'connection' => [Array],
+2026-04-13 09:33:07 -06:00:       'content-encoding' => [Array],
+2026-04-13 09:33:07 -06:00:       'content-language' => [Array],
+2026-04-13 09:33:07 -06:00:       'content-type' => [Array],
+2026-04-13 09:33:07 -06:00:       'date' => [Array],
+2026-04-13 09:33:07 -06:00:       'nel' => [Array],
+2026-04-13 09:33:07 -06:00:       'report-to' => [Array],
+2026-04-13 09:33:07 -06:00:       'server' => [Array],
+2026-04-13 09:33:07 -06:00:       'transfer-encoding' => [Array],
+2026-04-13 09:33:07 -06:00:       'vary' => [Array]
+2026-04-13 09:33:07 -06:00:     },
+2026-04-13 09:33:07 -06:00:     normalizedNames: Map(13) {
+2026-04-13 09:33:07 -06:00:       'alt-svc' => 'alt-svc',
+2026-04-13 09:33:07 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-04-13 09:33:07 -06:00:       'cf-ray' => 'cf-ray',
+2026-04-13 09:33:07 -06:00:       'connection' => 'connection',
+2026-04-13 09:33:07 -06:00:       'content-encoding' => 'content-encoding',
+2026-04-13 09:33:07 -06:00:       'content-language' => 'content-language',
+2026-04-13 09:33:07 -06:00:       'content-type' => 'content-type',
+2026-04-13 09:33:07 -06:00:       'date' => 'date',
+2026-04-13 09:33:07 -06:00:       'nel' => 'nel',
+2026-04-13 09:33:07 -06:00:       'report-to' => 'report-to',
+2026-04-13 09:33:07 -06:00:       'server' => 'server',
+2026-04-13 09:33:07 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-04-13 09:33:07 -06:00:       'vary' => 'vary'
+2026-04-13 09:33:07 -06:00:     },
+2026-04-13 09:33:07 -06:00:     lazyInit: undefined,
+2026-04-13 09:33:07 -06:00:     lazyUpdate: null
+2026-04-13 09:33:07 -06:00:   },
+2026-04-13 09:33:07 -06:00:   status: 404,
+2026-04-13 09:33:07 -06:00:   statusText: 'Not Found',
+2026-04-13 09:33:07 -06:00:   url: 'https://portal.lovable.com.hn/i18n/es.json',
+2026-04-13 09:33:07 -06:00:   ok: false,
+2026-04-13 09:33:07 -06:00:   type: undefined,
+2026-04-13 09:33:07 -06:00:   redirected: false,
+2026-04-13 09:33:07 -06:00:   name: 'HttpErrorResponse',
+2026-04-13 09:33:07 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/i18n/es.json: 404 Not Found',
+2026-04-13 09:33:07 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-04-13 09:33:07 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-04-13 09:33:07 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-04-13 09:33:07 -06:00:     '<head>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<title>Object not found!</title>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-04-13 09:33:07 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-04-13 09:33:07 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-04-13 09:33:07 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-04-13 09:33:07 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-04-13 09:33:07 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-04-13 09:33:07 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-04-13 09:33:07 -06:00:     '</head>\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '<body>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<h1>Object not found!</h1>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<p>\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '    The requested URL was not found on this server.\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '  \r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '    If you entered the URL manually please check your\r\n' +
+2026-04-13 09:33:07 -06:00:     '    spelling and try again.\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '  \r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '</p>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<p>\r\n' +
+2026-04-13 09:33:07 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-04-13 09:33:07 -06:00:     'the <a href="/cdn-cgi/l/email-protection#72021d01061f1301061700321e1d11131e1a1d0106">webmaster</a>.\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '</p>\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n' +
+2026-04-13 09:33:07 -06:00:     '<h2>Error 404</h2>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<address>\r\n' +
+2026-04-13 09:33:07 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-04-13 09:33:07 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-04-13 09:33:07 -06:00:     '</address>\r\n' +
+2026-04-13 09:33:07 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-04-13 09:33:07 -06:00:     '</html>\r\n' +
+2026-04-13 09:33:07 -06:00:     '\r\n'
+2026-04-13 09:33:07 -06:00: }
+2026-04-13 09:35:12 -06:00: uncaughtException ze {
+2026-04-13 09:35:12 -06:00:   headers: t {
+2026-04-13 09:35:12 -06:00:     headers: Map(13) {
+2026-04-13 09:35:12 -06:00:       'alt-svc' => [Array],
+2026-04-13 09:35:12 -06:00:       'cf-cache-status' => [Array],
+2026-04-13 09:35:12 -06:00:       'cf-ray' => [Array],
+2026-04-13 09:35:12 -06:00:       'connection' => [Array],
+2026-04-13 09:35:12 -06:00:       'content-encoding' => [Array],
+2026-04-13 09:35:12 -06:00:       'content-language' => [Array],
+2026-04-13 09:35:12 -06:00:       'content-type' => [Array],
+2026-04-13 09:35:12 -06:00:       'date' => [Array],
+2026-04-13 09:35:12 -06:00:       'nel' => [Array],
+2026-04-13 09:35:12 -06:00:       'report-to' => [Array],
+2026-04-13 09:35:12 -06:00:       'server' => [Array],
+2026-04-13 09:35:12 -06:00:       'transfer-encoding' => [Array],
+2026-04-13 09:35:12 -06:00:       'vary' => [Array]
+2026-04-13 09:35:12 -06:00:     },
+2026-04-13 09:35:12 -06:00:     normalizedNames: Map(13) {
+2026-04-13 09:35:12 -06:00:       'alt-svc' => 'alt-svc',
+2026-04-13 09:35:12 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-04-13 09:35:12 -06:00:       'cf-ray' => 'cf-ray',
+2026-04-13 09:35:12 -06:00:       'connection' => 'connection',
+2026-04-13 09:35:12 -06:00:       'content-encoding' => 'content-encoding',
+2026-04-13 09:35:12 -06:00:       'content-language' => 'content-language',
+2026-04-13 09:35:12 -06:00:       'content-type' => 'content-type',
+2026-04-13 09:35:12 -06:00:       'date' => 'date',
+2026-04-13 09:35:12 -06:00:       'nel' => 'nel',
+2026-04-13 09:35:12 -06:00:       'report-to' => 'report-to',
+2026-04-13 09:35:12 -06:00:       'server' => 'server',
+2026-04-13 09:35:12 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-04-13 09:35:12 -06:00:       'vary' => 'vary'
+2026-04-13 09:35:12 -06:00:     },
+2026-04-13 09:35:12 -06:00:     lazyInit: undefined,
+2026-04-13 09:35:12 -06:00:     lazyUpdate: null
+2026-04-13 09:35:12 -06:00:   },
+2026-04-13 09:35:12 -06:00:   status: 404,
+2026-04-13 09:35:12 -06:00:   statusText: 'Not Found',
+2026-04-13 09:35:12 -06:00:   url: 'https://portal.lovable.com.hn/i18n/es.json',
+2026-04-13 09:35:12 -06:00:   ok: false,
+2026-04-13 09:35:12 -06:00:   type: undefined,
+2026-04-13 09:35:12 -06:00:   redirected: false,
+2026-04-13 09:35:12 -06:00:   name: 'HttpErrorResponse',
+2026-04-13 09:35:12 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/i18n/es.json: 404 Not Found',
+2026-04-13 09:35:12 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-04-13 09:35:12 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-04-13 09:35:12 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-04-13 09:35:12 -06:00:     '<head>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<title>Object not found!</title>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-04-13 09:35:12 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-04-13 09:35:12 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-04-13 09:35:12 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-04-13 09:35:12 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-04-13 09:35:12 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-04-13 09:35:12 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-04-13 09:35:12 -06:00:     '</head>\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '<body>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<h1>Object not found!</h1>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<p>\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '    The requested URL was not found on this server.\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '  \r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '    If you entered the URL manually please check your\r\n' +
+2026-04-13 09:35:12 -06:00:     '    spelling and try again.\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '  \r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '</p>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<p>\r\n' +
+2026-04-13 09:35:12 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-04-13 09:35:12 -06:00:     'the <a href="/cdn-cgi/l/email-protection#33435c40475e5240475641735f5c50525f5b5c4047">webmaster</a>.\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '</p>\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n' +
+2026-04-13 09:35:12 -06:00:     '<h2>Error 404</h2>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<address>\r\n' +
+2026-04-13 09:35:12 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-04-13 09:35:12 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-04-13 09:35:12 -06:00:     '</address>\r\n' +
+2026-04-13 09:35:12 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-04-13 09:35:12 -06:00:     '</html>\r\n' +
+2026-04-13 09:35:12 -06:00:     '\r\n'
+2026-04-13 09:35:12 -06:00: }
+2026-04-13 09:52:38 -06:00: uncaughtException ze {
+2026-04-13 09:52:38 -06:00:   headers: t {
+2026-04-13 09:52:38 -06:00:     headers: Map(13) {
+2026-04-13 09:52:38 -06:00:       'alt-svc' => [Array],
+2026-04-13 09:52:38 -06:00:       'cf-cache-status' => [Array],
+2026-04-13 09:52:38 -06:00:       'cf-ray' => [Array],
+2026-04-13 09:52:38 -06:00:       'connection' => [Array],
+2026-04-13 09:52:38 -06:00:       'content-encoding' => [Array],
+2026-04-13 09:52:38 -06:00:       'content-language' => [Array],
+2026-04-13 09:52:38 -06:00:       'content-type' => [Array],
+2026-04-13 09:52:38 -06:00:       'date' => [Array],
+2026-04-13 09:52:38 -06:00:       'nel' => [Array],
+2026-04-13 09:52:38 -06:00:       'report-to' => [Array],
+2026-04-13 09:52:38 -06:00:       'server' => [Array],
+2026-04-13 09:52:38 -06:00:       'transfer-encoding' => [Array],
+2026-04-13 09:52:38 -06:00:       'vary' => [Array]
+2026-04-13 09:52:38 -06:00:     },
+2026-04-13 09:52:38 -06:00:     normalizedNames: Map(13) {
+2026-04-13 09:52:38 -06:00:       'alt-svc' => 'alt-svc',
+2026-04-13 09:52:38 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-04-13 09:52:38 -06:00:       'cf-ray' => 'cf-ray',
+2026-04-13 09:52:38 -06:00:       'connection' => 'connection',
+2026-04-13 09:52:38 -06:00:       'content-encoding' => 'content-encoding',
+2026-04-13 09:52:38 -06:00:       'content-language' => 'content-language',
+2026-04-13 09:52:38 -06:00:       'content-type' => 'content-type',
+2026-04-13 09:52:38 -06:00:       'date' => 'date',
+2026-04-13 09:52:38 -06:00:       'nel' => 'nel',
+2026-04-13 09:52:38 -06:00:       'report-to' => 'report-to',
+2026-04-13 09:52:38 -06:00:       'server' => 'server',
+2026-04-13 09:52:38 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-04-13 09:52:38 -06:00:       'vary' => 'vary'
+2026-04-13 09:52:38 -06:00:     },
+2026-04-13 09:52:38 -06:00:     lazyInit: undefined,
+2026-04-13 09:52:38 -06:00:     lazyUpdate: null
+2026-04-13 09:52:38 -06:00:   },
+2026-04-13 09:52:38 -06:00:   status: 404,
+2026-04-13 09:52:38 -06:00:   statusText: 'Not Found',
+2026-04-13 09:52:38 -06:00:   url: 'https://portal.lovable.com.hn/i18n/es.json',
+2026-04-13 09:52:38 -06:00:   ok: false,
+2026-04-13 09:52:38 -06:00:   type: undefined,
+2026-04-13 09:52:38 -06:00:   redirected: false,
+2026-04-13 09:52:38 -06:00:   name: 'HttpErrorResponse',
+2026-04-13 09:52:38 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/i18n/es.json: 404 Not Found',
+2026-04-13 09:52:38 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-04-13 09:52:38 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-04-13 09:52:38 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-04-13 09:52:38 -06:00:     '<head>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<title>Object not found!</title>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-04-13 09:52:38 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-04-13 09:52:38 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-04-13 09:52:38 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-04-13 09:52:38 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-04-13 09:52:38 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-04-13 09:52:38 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-04-13 09:52:38 -06:00:     '</head>\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '<body>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<h1>Object not found!</h1>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<p>\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '    The requested URL was not found on this server.\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '  \r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '    If you entered the URL manually please check your\r\n' +
+2026-04-13 09:52:38 -06:00:     '    spelling and try again.\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '  \r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '</p>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<p>\r\n' +
+2026-04-13 09:52:38 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-04-13 09:52:38 -06:00:     'the <a href="/cdn-cgi/l/email-protection#97e7f8e4e3faf6e4e3f2e5d7fbf8f4f6fbfff8e4e3">webmaster</a>.\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '</p>\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n' +
+2026-04-13 09:52:38 -06:00:     '<h2>Error 404</h2>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<address>\r\n' +
+2026-04-13 09:52:38 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-04-13 09:52:38 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-04-13 09:52:38 -06:00:     '</address>\r\n' +
+2026-04-13 09:52:38 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-04-13 09:52:38 -06:00:     '</html>\r\n' +
+2026-04-13 09:52:38 -06:00:     '\r\n'
+2026-04-13 09:52:38 -06:00: }
+2026-04-16 18:50:51 -06:00: Error loading menu from API: ze {
+2026-04-16 18:50:51 -06:00:   headers: t {
+2026-04-16 18:50:51 -06:00:     headers: Map(13) {
+2026-04-16 18:50:51 -06:00:       'accept-ranges' => [Array],
+2026-04-16 18:50:51 -06:00:       'alt-svc' => [Array],
+2026-04-16 18:50:51 -06:00:       'cf-cache-status' => [Array],
+2026-04-16 18:50:51 -06:00:       'cf-ray' => [Array],
+2026-04-16 18:50:51 -06:00:       'connection' => [Array],
+2026-04-16 18:50:51 -06:00:       'content-language' => [Array],
+2026-04-16 18:50:51 -06:00:       'content-type' => [Array],
+2026-04-16 18:50:51 -06:00:       'date' => [Array],
+2026-04-16 18:50:51 -06:00:       'nel' => [Array],
+2026-04-16 18:50:51 -06:00:       'report-to' => [Array],
+2026-04-16 18:50:51 -06:00:       'server' => [Array],
+2026-04-16 18:50:51 -06:00:       'transfer-encoding' => [Array],
+2026-04-16 18:50:51 -06:00:       'vary' => [Array]
+2026-04-16 18:50:51 -06:00:     },
+2026-04-16 18:50:51 -06:00:     normalizedNames: Map(13) {
+2026-04-16 18:50:51 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-04-16 18:50:51 -06:00:       'alt-svc' => 'alt-svc',
+2026-04-16 18:50:51 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-04-16 18:50:51 -06:00:       'cf-ray' => 'cf-ray',
+2026-04-16 18:50:51 -06:00:       'connection' => 'connection',
+2026-04-16 18:50:51 -06:00:       'content-language' => 'content-language',
+2026-04-16 18:50:51 -06:00:       'content-type' => 'content-type',
+2026-04-16 18:50:51 -06:00:       'date' => 'date',
+2026-04-16 18:50:51 -06:00:       'nel' => 'nel',
+2026-04-16 18:50:51 -06:00:       'report-to' => 'report-to',
+2026-04-16 18:50:51 -06:00:       'server' => 'server',
+2026-04-16 18:50:51 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-04-16 18:50:51 -06:00:       'vary' => 'vary'
+2026-04-16 18:50:51 -06:00:     },
+2026-04-16 18:50:51 -06:00:     lazyInit: undefined,
+2026-04-16 18:50:51 -06:00:     lazyUpdate: null
+2026-04-16 18:50:51 -06:00:   },
+2026-04-16 18:50:51 -06:00:   status: 503,
+2026-04-16 18:50:51 -06:00:   statusText: 'Service Unavailable',
+2026-04-16 18:50:51 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-04-16 18:50:51 -06:00:   ok: false,
+2026-04-16 18:50:51 -06:00:   type: undefined,
+2026-04-16 18:50:51 -06:00:   redirected: false,
+2026-04-16 18:50:51 -06:00:   name: 'HttpErrorResponse',
+2026-04-16 18:50:51 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-04-16 18:50:51 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-04-16 18:50:51 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-04-16 18:50:51 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-04-16 18:50:51 -06:00:     '<head>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-04-16 18:50:51 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-04-16 18:50:51 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-04-16 18:50:51 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-04-16 18:50:51 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-04-16 18:50:51 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-04-16 18:50:51 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-04-16 18:50:51 -06:00:     '</head>\r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n' +
+2026-04-16 18:50:51 -06:00:     '<body>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<p>\r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n' +
+2026-04-16 18:50:51 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-04-16 18:50:51 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-04-16 18:50:51 -06:00:     '    problems. Please try again later. \r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n' +
+2026-04-16 18:50:51 -06:00:     '</p>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<p>\r\n' +
+2026-04-16 18:50:51 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-04-16 18:50:51 -06:00:     'the <a href="/cdn-cgi/l/email-protection#5b2b34282f363a282f3e291b3734383a373334282f">webmaster</a>.\r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n' +
+2026-04-16 18:50:51 -06:00:     '</p>\r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n' +
+2026-04-16 18:50:51 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<address>\r\n' +
+2026-04-16 18:50:51 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-04-16 18:50:51 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-04-16 18:50:51 -06:00:     '</address>\r\n' +
+2026-04-16 18:50:51 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js" defer></script></body>\r\n' +
+2026-04-16 18:50:51 -06:00:     '</html>\r\n' +
+2026-04-16 18:50:51 -06:00:     '\r\n'
+2026-04-16 18:50:51 -06:00: }
+2026-04-17 00:58:59 -06:00: Error loading menu from API: ze {
+2026-04-17 00:58:59 -06:00:   headers: t {
+2026-04-17 00:58:59 -06:00:     headers: Map(13) {
+2026-04-17 00:58:59 -06:00:       'accept-ranges' => [Array],
+2026-04-17 00:58:59 -06:00:       'alt-svc' => [Array],
+2026-04-17 00:58:59 -06:00:       'cf-cache-status' => [Array],
+2026-04-17 00:58:59 -06:00:       'cf-ray' => [Array],
+2026-04-17 00:58:59 -06:00:       'connection' => [Array],
+2026-04-17 00:58:59 -06:00:       'content-language' => [Array],
+2026-04-17 00:58:59 -06:00:       'content-type' => [Array],
+2026-04-17 00:58:59 -06:00:       'date' => [Array],
+2026-04-17 00:58:59 -06:00:       'nel' => [Array],
+2026-04-17 00:58:59 -06:00:       'report-to' => [Array],
+2026-04-17 00:58:59 -06:00:       'server' => [Array],
+2026-04-17 00:58:59 -06:00:       'transfer-encoding' => [Array],
+2026-04-17 00:58:59 -06:00:       'vary' => [Array]
+2026-04-17 00:58:59 -06:00:     },
+2026-04-17 00:58:59 -06:00:     normalizedNames: Map(13) {
+2026-04-17 00:58:59 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-04-17 00:58:59 -06:00:       'alt-svc' => 'alt-svc',
+2026-04-17 00:58:59 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-04-17 00:58:59 -06:00:       'cf-ray' => 'cf-ray',
+2026-04-17 00:58:59 -06:00:       'connection' => 'connection',
+2026-04-17 00:58:59 -06:00:       'content-language' => 'content-language',
+2026-04-17 00:58:59 -06:00:       'content-type' => 'content-type',
+2026-04-17 00:58:59 -06:00:       'date' => 'date',
+2026-04-17 00:58:59 -06:00:       'nel' => 'nel',
+2026-04-17 00:58:59 -06:00:       'report-to' => 'report-to',
+2026-04-17 00:58:59 -06:00:       'server' => 'server',
+2026-04-17 00:58:59 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-04-17 00:58:59 -06:00:       'vary' => 'vary'
+2026-04-17 00:58:59 -06:00:     },
+2026-04-17 00:58:59 -06:00:     lazyInit: undefined,
+2026-04-17 00:58:59 -06:00:     lazyUpdate: null
+2026-04-17 00:58:59 -06:00:   },
+2026-04-17 00:58:59 -06:00:   status: 503,
+2026-04-17 00:58:59 -06:00:   statusText: 'Service Unavailable',
+2026-04-17 00:58:59 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-04-17 00:58:59 -06:00:   ok: false,
+2026-04-17 00:58:59 -06:00:   type: undefined,
+2026-04-17 00:58:59 -06:00:   redirected: false,
+2026-04-17 00:58:59 -06:00:   name: 'HttpErrorResponse',
+2026-04-17 00:58:59 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-04-17 00:58:59 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-04-17 00:58:59 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-04-17 00:58:59 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-04-17 00:58:59 -06:00:     '<head>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-04-17 00:58:59 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-04-17 00:58:59 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-04-17 00:58:59 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-04-17 00:58:59 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-04-17 00:58:59 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-04-17 00:58:59 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-04-17 00:58:59 -06:00:     '</head>\r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n' +
+2026-04-17 00:58:59 -06:00:     '<body>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<p>\r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n' +
+2026-04-17 00:58:59 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-04-17 00:58:59 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-04-17 00:58:59 -06:00:     '    problems. Please try again later. \r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n' +
+2026-04-17 00:58:59 -06:00:     '</p>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<p>\r\n' +
+2026-04-17 00:58:59 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-04-17 00:58:59 -06:00:     'the <a href="/cdn-cgi/l/email-protection#b2c2ddc1c6dfd3c1c6d7c0f2deddd1d3dedaddc1c6">webmaster</a>.\r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n' +
+2026-04-17 00:58:59 -06:00:     '</p>\r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n' +
+2026-04-17 00:58:59 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<address>\r\n' +
+2026-04-17 00:58:59 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-04-17 00:58:59 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-04-17 00:58:59 -06:00:     '</address>\r\n' +
+2026-04-17 00:58:59 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js" defer></script></body>\r\n' +
+2026-04-17 00:58:59 -06:00:     '</html>\r\n' +
+2026-04-17 00:58:59 -06:00:     '\r\n'
+2026-04-17 00:58:59 -06:00: }
+2026-04-17 06:30:39 -06:00: Error loading menu from API: ze {
+2026-04-17 06:30:39 -06:00:   headers: t {
+2026-04-17 06:30:39 -06:00:     headers: Map(13) {
+2026-04-17 06:30:39 -06:00:       'accept-ranges' => [Array],
+2026-04-17 06:30:39 -06:00:       'alt-svc' => [Array],
+2026-04-17 06:30:39 -06:00:       'cf-cache-status' => [Array],
+2026-04-17 06:30:39 -06:00:       'cf-ray' => [Array],
+2026-04-17 06:30:39 -06:00:       'connection' => [Array],
+2026-04-17 06:30:39 -06:00:       'content-language' => [Array],
+2026-04-17 06:30:39 -06:00:       'content-type' => [Array],
+2026-04-17 06:30:39 -06:00:       'date' => [Array],
+2026-04-17 06:30:39 -06:00:       'nel' => [Array],
+2026-04-17 06:30:39 -06:00:       'report-to' => [Array],
+2026-04-17 06:30:39 -06:00:       'server' => [Array],
+2026-04-17 06:30:39 -06:00:       'transfer-encoding' => [Array],
+2026-04-17 06:30:39 -06:00:       'vary' => [Array]
+2026-04-17 06:30:39 -06:00:     },
+2026-04-17 06:30:39 -06:00:     normalizedNames: Map(13) {
+2026-04-17 06:30:39 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-04-17 06:30:39 -06:00:       'alt-svc' => 'alt-svc',
+2026-04-17 06:30:39 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-04-17 06:30:39 -06:00:       'cf-ray' => 'cf-ray',
+2026-04-17 06:30:39 -06:00:       'connection' => 'connection',
+2026-04-17 06:30:39 -06:00:       'content-language' => 'content-language',
+2026-04-17 06:30:39 -06:00:       'content-type' => 'content-type',
+2026-04-17 06:30:39 -06:00:       'date' => 'date',
+2026-04-17 06:30:39 -06:00:       'nel' => 'nel',
+2026-04-17 06:30:39 -06:00:       'report-to' => 'report-to',
+2026-04-17 06:30:39 -06:00:       'server' => 'server',
+2026-04-17 06:30:39 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-04-17 06:30:39 -06:00:       'vary' => 'vary'
+2026-04-17 06:30:39 -06:00:     },
+2026-04-17 06:30:39 -06:00:     lazyInit: undefined,
+2026-04-17 06:30:39 -06:00:     lazyUpdate: null
+2026-04-17 06:30:39 -06:00:   },
+2026-04-17 06:30:39 -06:00:   status: 503,
+2026-04-17 06:30:39 -06:00:   statusText: 'Service Unavailable',
+2026-04-17 06:30:39 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-04-17 06:30:39 -06:00:   ok: false,
+2026-04-17 06:30:39 -06:00:   type: undefined,
+2026-04-17 06:30:39 -06:00:   redirected: false,
+2026-04-17 06:30:39 -06:00:   name: 'HttpErrorResponse',
+2026-04-17 06:30:39 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-04-17 06:30:39 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-04-17 06:30:39 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-04-17 06:30:39 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-04-17 06:30:39 -06:00:     '<head>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-04-17 06:30:39 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-04-17 06:30:39 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-04-17 06:30:39 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-04-17 06:30:39 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-04-17 06:30:39 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-04-17 06:30:39 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-04-17 06:30:39 -06:00:     '</head>\r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n' +
+2026-04-17 06:30:39 -06:00:     '<body>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<p>\r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n' +
+2026-04-17 06:30:39 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-04-17 06:30:39 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-04-17 06:30:39 -06:00:     '    problems. Please try again later. \r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n' +
+2026-04-17 06:30:39 -06:00:     '</p>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<p>\r\n' +
+2026-04-17 06:30:39 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-04-17 06:30:39 -06:00:     'the <a href="/cdn-cgi/l/email-protection#1d6d726e69707c6e69786f5d71727e7c7175726e69">webmaster</a>.\r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n' +
+2026-04-17 06:30:39 -06:00:     '</p>\r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n' +
+2026-04-17 06:30:39 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<address>\r\n' +
+2026-04-17 06:30:39 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-04-17 06:30:39 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-04-17 06:30:39 -06:00:     '</address>\r\n' +
+2026-04-17 06:30:39 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js" defer></script></body>\r\n' +
+2026-04-17 06:30:39 -06:00:     '</html>\r\n' +
+2026-04-17 06:30:39 -06:00:     '\r\n'
+2026-04-17 06:30:39 -06:00: }
+2026-05-06 02:14:35 -06:00: Error loading menu from API: ze {
+2026-05-06 02:14:35 -06:00:   headers: t {
+2026-05-06 02:14:35 -06:00:     headers: Map(13) {
+2026-05-06 02:14:35 -06:00:       'accept-ranges' => [Array],
+2026-05-06 02:14:35 -06:00:       'alt-svc' => [Array],
+2026-05-06 02:14:35 -06:00:       'cf-cache-status' => [Array],
+2026-05-06 02:14:35 -06:00:       'cf-ray' => [Array],
+2026-05-06 02:14:35 -06:00:       'connection' => [Array],
+2026-05-06 02:14:35 -06:00:       'content-language' => [Array],
+2026-05-06 02:14:35 -06:00:       'content-type' => [Array],
+2026-05-06 02:14:35 -06:00:       'date' => [Array],
+2026-05-06 02:14:35 -06:00:       'nel' => [Array],
+2026-05-06 02:14:35 -06:00:       'report-to' => [Array],
+2026-05-06 02:14:35 -06:00:       'server' => [Array],
+2026-05-06 02:14:35 -06:00:       'transfer-encoding' => [Array],
+2026-05-06 02:14:35 -06:00:       'vary' => [Array]
+2026-05-06 02:14:35 -06:00:     },
+2026-05-06 02:14:35 -06:00:     normalizedNames: Map(13) {
+2026-05-06 02:14:35 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-06 02:14:35 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-06 02:14:35 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-06 02:14:35 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-06 02:14:35 -06:00:       'connection' => 'connection',
+2026-05-06 02:14:35 -06:00:       'content-language' => 'content-language',
+2026-05-06 02:14:35 -06:00:       'content-type' => 'content-type',
+2026-05-06 02:14:35 -06:00:       'date' => 'date',
+2026-05-06 02:14:35 -06:00:       'nel' => 'nel',
+2026-05-06 02:14:35 -06:00:       'report-to' => 'report-to',
+2026-05-06 02:14:35 -06:00:       'server' => 'server',
+2026-05-06 02:14:35 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-06 02:14:35 -06:00:       'vary' => 'vary'
+2026-05-06 02:14:35 -06:00:     },
+2026-05-06 02:14:35 -06:00:     lazyInit: undefined,
+2026-05-06 02:14:35 -06:00:     lazyUpdate: null
+2026-05-06 02:14:35 -06:00:   },
+2026-05-06 02:14:35 -06:00:   status: 503,
+2026-05-06 02:14:35 -06:00:   statusText: 'Service Unavailable',
+2026-05-06 02:14:35 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-06 02:14:35 -06:00:   ok: false,
+2026-05-06 02:14:35 -06:00:   type: undefined,
+2026-05-06 02:14:35 -06:00:   redirected: false,
+2026-05-06 02:14:35 -06:00:   name: 'HttpErrorResponse',
+2026-05-06 02:14:35 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-06 02:14:35 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-06 02:14:35 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-06 02:14:35 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-06 02:14:35 -06:00:     '<head>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-06 02:14:35 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-06 02:14:35 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-06 02:14:35 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-06 02:14:35 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-06 02:14:35 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-06 02:14:35 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-06 02:14:35 -06:00:     '</head>\r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n' +
+2026-05-06 02:14:35 -06:00:     '<body>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<p>\r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n' +
+2026-05-06 02:14:35 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-06 02:14:35 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-06 02:14:35 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n' +
+2026-05-06 02:14:35 -06:00:     '</p>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<p>\r\n' +
+2026-05-06 02:14:35 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-06 02:14:35 -06:00:     'the <a href="/cdn-cgi/l/email-protection#13637c60677e7260677661537f7c70727f7b7c6067">webmaster</a>.\r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n' +
+2026-05-06 02:14:35 -06:00:     '</p>\r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n' +
+2026-05-06 02:14:35 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<address>\r\n' +
+2026-05-06 02:14:35 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-06 02:14:35 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-06 02:14:35 -06:00:     '</address>\r\n' +
+2026-05-06 02:14:35 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-06 02:14:35 -06:00:     '</html>\r\n' +
+2026-05-06 02:14:35 -06:00:     '\r\n'
+2026-05-06 02:14:35 -06:00: }
+2026-05-06 08:15:28 -06:00: Error loading menu from API: ze {
+2026-05-06 08:15:28 -06:00:   headers: t {
+2026-05-06 08:15:28 -06:00:     headers: Map(13) {
+2026-05-06 08:15:28 -06:00:       'accept-ranges' => [Array],
+2026-05-06 08:15:28 -06:00:       'alt-svc' => [Array],
+2026-05-06 08:15:28 -06:00:       'cf-cache-status' => [Array],
+2026-05-06 08:15:28 -06:00:       'cf-ray' => [Array],
+2026-05-06 08:15:28 -06:00:       'connection' => [Array],
+2026-05-06 08:15:28 -06:00:       'content-language' => [Array],
+2026-05-06 08:15:28 -06:00:       'content-type' => [Array],
+2026-05-06 08:15:28 -06:00:       'date' => [Array],
+2026-05-06 08:15:28 -06:00:       'nel' => [Array],
+2026-05-06 08:15:28 -06:00:       'report-to' => [Array],
+2026-05-06 08:15:28 -06:00:       'server' => [Array],
+2026-05-06 08:15:28 -06:00:       'transfer-encoding' => [Array],
+2026-05-06 08:15:28 -06:00:       'vary' => [Array]
+2026-05-06 08:15:28 -06:00:     },
+2026-05-06 08:15:28 -06:00:     normalizedNames: Map(13) {
+2026-05-06 08:15:28 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-06 08:15:28 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-06 08:15:28 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-06 08:15:28 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-06 08:15:28 -06:00:       'connection' => 'connection',
+2026-05-06 08:15:28 -06:00:       'content-language' => 'content-language',
+2026-05-06 08:15:28 -06:00:       'content-type' => 'content-type',
+2026-05-06 08:15:28 -06:00:       'date' => 'date',
+2026-05-06 08:15:28 -06:00:       'nel' => 'nel',
+2026-05-06 08:15:28 -06:00:       'report-to' => 'report-to',
+2026-05-06 08:15:28 -06:00:       'server' => 'server',
+2026-05-06 08:15:28 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-06 08:15:28 -06:00:       'vary' => 'vary'
+2026-05-06 08:15:28 -06:00:     },
+2026-05-06 08:15:28 -06:00:     lazyInit: undefined,
+2026-05-06 08:15:28 -06:00:     lazyUpdate: null
+2026-05-06 08:15:28 -06:00:   },
+2026-05-06 08:15:28 -06:00:   status: 503,
+2026-05-06 08:15:28 -06:00:   statusText: 'Service Unavailable',
+2026-05-06 08:15:28 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-06 08:15:28 -06:00:   ok: false,
+2026-05-06 08:15:28 -06:00:   type: undefined,
+2026-05-06 08:15:28 -06:00:   redirected: false,
+2026-05-06 08:15:28 -06:00:   name: 'HttpErrorResponse',
+2026-05-06 08:15:28 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-06 08:15:28 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-06 08:15:28 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-06 08:15:28 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-06 08:15:28 -06:00:     '<head>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-06 08:15:28 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-06 08:15:28 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-06 08:15:28 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-06 08:15:28 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-06 08:15:28 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-06 08:15:28 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-06 08:15:28 -06:00:     '</head>\r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n' +
+2026-05-06 08:15:28 -06:00:     '<body>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<p>\r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n' +
+2026-05-06 08:15:28 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-06 08:15:28 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-06 08:15:28 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n' +
+2026-05-06 08:15:28 -06:00:     '</p>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<p>\r\n' +
+2026-05-06 08:15:28 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-06 08:15:28 -06:00:     'the <a href="/cdn-cgi/l/email-protection#60100f13140d0113140512200c0f03010c080f1314">webmaster</a>.\r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n' +
+2026-05-06 08:15:28 -06:00:     '</p>\r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n' +
+2026-05-06 08:15:28 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<address>\r\n' +
+2026-05-06 08:15:28 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-06 08:15:28 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-06 08:15:28 -06:00:     '</address>\r\n' +
+2026-05-06 08:15:28 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-06 08:15:28 -06:00:     '</html>\r\n' +
+2026-05-06 08:15:28 -06:00:     '\r\n'
+2026-05-06 08:15:28 -06:00: }
+2026-05-06 15:25:03 -06:00: Error loading menu from API: ze {
+2026-05-06 15:25:03 -06:00:   headers: t {
+2026-05-06 15:25:03 -06:00:     headers: Map(13) {
+2026-05-06 15:25:03 -06:00:       'accept-ranges' => [Array],
+2026-05-06 15:25:03 -06:00:       'alt-svc' => [Array],
+2026-05-06 15:25:03 -06:00:       'cf-cache-status' => [Array],
+2026-05-06 15:25:03 -06:00:       'cf-ray' => [Array],
+2026-05-06 15:25:03 -06:00:       'connection' => [Array],
+2026-05-06 15:25:03 -06:00:       'content-language' => [Array],
+2026-05-06 15:25:03 -06:00:       'content-type' => [Array],
+2026-05-06 15:25:03 -06:00:       'date' => [Array],
+2026-05-06 15:25:03 -06:00:       'nel' => [Array],
+2026-05-06 15:25:03 -06:00:       'report-to' => [Array],
+2026-05-06 15:25:03 -06:00:       'server' => [Array],
+2026-05-06 15:25:03 -06:00:       'transfer-encoding' => [Array],
+2026-05-06 15:25:03 -06:00:       'vary' => [Array]
+2026-05-06 15:25:03 -06:00:     },
+2026-05-06 15:25:03 -06:00:     normalizedNames: Map(13) {
+2026-05-06 15:25:03 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-06 15:25:03 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-06 15:25:03 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-06 15:25:03 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-06 15:25:03 -06:00:       'connection' => 'connection',
+2026-05-06 15:25:03 -06:00:       'content-language' => 'content-language',
+2026-05-06 15:25:03 -06:00:       'content-type' => 'content-type',
+2026-05-06 15:25:03 -06:00:       'date' => 'date',
+2026-05-06 15:25:03 -06:00:       'nel' => 'nel',
+2026-05-06 15:25:03 -06:00:       'report-to' => 'report-to',
+2026-05-06 15:25:03 -06:00:       'server' => 'server',
+2026-05-06 15:25:03 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-06 15:25:03 -06:00:       'vary' => 'vary'
+2026-05-06 15:25:03 -06:00:     },
+2026-05-06 15:25:03 -06:00:     lazyInit: undefined,
+2026-05-06 15:25:03 -06:00:     lazyUpdate: null
+2026-05-06 15:25:03 -06:00:   },
+2026-05-06 15:25:03 -06:00:   status: 503,
+2026-05-06 15:25:03 -06:00:   statusText: 'Service Unavailable',
+2026-05-06 15:25:03 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-06 15:25:03 -06:00:   ok: false,
+2026-05-06 15:25:03 -06:00:   type: undefined,
+2026-05-06 15:25:03 -06:00:   redirected: false,
+2026-05-06 15:25:03 -06:00:   name: 'HttpErrorResponse',
+2026-05-06 15:25:03 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-06 15:25:03 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-06 15:25:03 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-06 15:25:03 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-06 15:25:03 -06:00:     '<head>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-06 15:25:03 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-06 15:25:03 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-06 15:25:03 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-06 15:25:03 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-06 15:25:03 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-06 15:25:03 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-06 15:25:03 -06:00:     '</head>\r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n' +
+2026-05-06 15:25:03 -06:00:     '<body>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<p>\r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n' +
+2026-05-06 15:25:03 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-06 15:25:03 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-06 15:25:03 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n' +
+2026-05-06 15:25:03 -06:00:     '</p>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<p>\r\n' +
+2026-05-06 15:25:03 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-06 15:25:03 -06:00:     'the <a href="/cdn-cgi/l/email-protection#0979667a7d64687a7d6c7b4965666a686561667a7d">webmaster</a>.\r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n' +
+2026-05-06 15:25:03 -06:00:     '</p>\r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n' +
+2026-05-06 15:25:03 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<address>\r\n' +
+2026-05-06 15:25:03 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-06 15:25:03 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-06 15:25:03 -06:00:     '</address>\r\n' +
+2026-05-06 15:25:03 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-06 15:25:03 -06:00:     '</html>\r\n' +
+2026-05-06 15:25:03 -06:00:     '\r\n'
+2026-05-06 15:25:03 -06:00: }
+2026-05-06 22:15:03 -06:00: Error loading menu from API: ze {
+2026-05-06 22:15:03 -06:00:   headers: t {
+2026-05-06 22:15:03 -06:00:     headers: Map(13) {
+2026-05-06 22:15:03 -06:00:       'accept-ranges' => [Array],
+2026-05-06 22:15:03 -06:00:       'alt-svc' => [Array],
+2026-05-06 22:15:03 -06:00:       'cf-cache-status' => [Array],
+2026-05-06 22:15:03 -06:00:       'cf-ray' => [Array],
+2026-05-06 22:15:03 -06:00:       'connection' => [Array],
+2026-05-06 22:15:03 -06:00:       'content-language' => [Array],
+2026-05-06 22:15:03 -06:00:       'content-type' => [Array],
+2026-05-06 22:15:03 -06:00:       'date' => [Array],
+2026-05-06 22:15:03 -06:00:       'nel' => [Array],
+2026-05-06 22:15:03 -06:00:       'report-to' => [Array],
+2026-05-06 22:15:03 -06:00:       'server' => [Array],
+2026-05-06 22:15:03 -06:00:       'transfer-encoding' => [Array],
+2026-05-06 22:15:03 -06:00:       'vary' => [Array]
+2026-05-06 22:15:03 -06:00:     },
+2026-05-06 22:15:03 -06:00:     normalizedNames: Map(13) {
+2026-05-06 22:15:03 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-06 22:15:03 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-06 22:15:03 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-06 22:15:03 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-06 22:15:03 -06:00:       'connection' => 'connection',
+2026-05-06 22:15:03 -06:00:       'content-language' => 'content-language',
+2026-05-06 22:15:03 -06:00:       'content-type' => 'content-type',
+2026-05-06 22:15:03 -06:00:       'date' => 'date',
+2026-05-06 22:15:03 -06:00:       'nel' => 'nel',
+2026-05-06 22:15:03 -06:00:       'report-to' => 'report-to',
+2026-05-06 22:15:03 -06:00:       'server' => 'server',
+2026-05-06 22:15:03 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-06 22:15:03 -06:00:       'vary' => 'vary'
+2026-05-06 22:15:03 -06:00:     },
+2026-05-06 22:15:03 -06:00:     lazyInit: undefined,
+2026-05-06 22:15:03 -06:00:     lazyUpdate: null
+2026-05-06 22:15:03 -06:00:   },
+2026-05-06 22:15:03 -06:00:   status: 503,
+2026-05-06 22:15:03 -06:00:   statusText: 'Service Unavailable',
+2026-05-06 22:15:03 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-06 22:15:03 -06:00:   ok: false,
+2026-05-06 22:15:03 -06:00:   type: undefined,
+2026-05-06 22:15:03 -06:00:   redirected: false,
+2026-05-06 22:15:03 -06:00:   name: 'HttpErrorResponse',
+2026-05-06 22:15:03 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-06 22:15:03 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-06 22:15:03 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-06 22:15:03 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-06 22:15:03 -06:00:     '<head>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-06 22:15:03 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-06 22:15:03 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-06 22:15:03 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-06 22:15:03 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-06 22:15:03 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-06 22:15:03 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-06 22:15:03 -06:00:     '</head>\r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n' +
+2026-05-06 22:15:03 -06:00:     '<body>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<p>\r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n' +
+2026-05-06 22:15:03 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-06 22:15:03 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-06 22:15:03 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n' +
+2026-05-06 22:15:03 -06:00:     '</p>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<p>\r\n' +
+2026-05-06 22:15:03 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-06 22:15:03 -06:00:     'the <a href="/cdn-cgi/l/email-protection#e898879b9c85899b9c8d9aa884878b898480879b9c">webmaster</a>.\r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n' +
+2026-05-06 22:15:03 -06:00:     '</p>\r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n' +
+2026-05-06 22:15:03 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<address>\r\n' +
+2026-05-06 22:15:03 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-06 22:15:03 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-06 22:15:03 -06:00:     '</address>\r\n' +
+2026-05-06 22:15:03 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-06 22:15:03 -06:00:     '</html>\r\n' +
+2026-05-06 22:15:03 -06:00:     '\r\n'
+2026-05-06 22:15:03 -06:00: }
+2026-05-07 05:01:16 -06:00: Error loading menu from API: ze {
+2026-05-07 05:01:16 -06:00:   headers: t {
+2026-05-07 05:01:16 -06:00:     headers: Map(13) {
+2026-05-07 05:01:16 -06:00:       'accept-ranges' => [Array],
+2026-05-07 05:01:16 -06:00:       'alt-svc' => [Array],
+2026-05-07 05:01:16 -06:00:       'cf-cache-status' => [Array],
+2026-05-07 05:01:16 -06:00:       'cf-ray' => [Array],
+2026-05-07 05:01:16 -06:00:       'connection' => [Array],
+2026-05-07 05:01:16 -06:00:       'content-language' => [Array],
+2026-05-07 05:01:16 -06:00:       'content-type' => [Array],
+2026-05-07 05:01:16 -06:00:       'date' => [Array],
+2026-05-07 05:01:16 -06:00:       'nel' => [Array],
+2026-05-07 05:01:16 -06:00:       'report-to' => [Array],
+2026-05-07 05:01:16 -06:00:       'server' => [Array],
+2026-05-07 05:01:16 -06:00:       'transfer-encoding' => [Array],
+2026-05-07 05:01:16 -06:00:       'vary' => [Array]
+2026-05-07 05:01:16 -06:00:     },
+2026-05-07 05:01:16 -06:00:     normalizedNames: Map(13) {
+2026-05-07 05:01:16 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-07 05:01:16 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-07 05:01:16 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-07 05:01:16 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-07 05:01:16 -06:00:       'connection' => 'connection',
+2026-05-07 05:01:16 -06:00:       'content-language' => 'content-language',
+2026-05-07 05:01:16 -06:00:       'content-type' => 'content-type',
+2026-05-07 05:01:16 -06:00:       'date' => 'date',
+2026-05-07 05:01:16 -06:00:       'nel' => 'nel',
+2026-05-07 05:01:16 -06:00:       'report-to' => 'report-to',
+2026-05-07 05:01:16 -06:00:       'server' => 'server',
+2026-05-07 05:01:16 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-07 05:01:16 -06:00:       'vary' => 'vary'
+2026-05-07 05:01:16 -06:00:     },
+2026-05-07 05:01:16 -06:00:     lazyInit: undefined,
+2026-05-07 05:01:16 -06:00:     lazyUpdate: null
+2026-05-07 05:01:16 -06:00:   },
+2026-05-07 05:01:16 -06:00:   status: 503,
+2026-05-07 05:01:16 -06:00:   statusText: 'Service Unavailable',
+2026-05-07 05:01:16 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-07 05:01:16 -06:00:   ok: false,
+2026-05-07 05:01:16 -06:00:   type: undefined,
+2026-05-07 05:01:16 -06:00:   redirected: false,
+2026-05-07 05:01:16 -06:00:   name: 'HttpErrorResponse',
+2026-05-07 05:01:16 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-07 05:01:16 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-07 05:01:16 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-07 05:01:16 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-07 05:01:16 -06:00:     '<head>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-07 05:01:16 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-07 05:01:16 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-07 05:01:16 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-07 05:01:16 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-07 05:01:16 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-07 05:01:16 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-07 05:01:16 -06:00:     '</head>\r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n' +
+2026-05-07 05:01:16 -06:00:     '<body>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<p>\r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n' +
+2026-05-07 05:01:16 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-07 05:01:16 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-07 05:01:16 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n' +
+2026-05-07 05:01:16 -06:00:     '</p>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<p>\r\n' +
+2026-05-07 05:01:16 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-07 05:01:16 -06:00:     'the <a href="/cdn-cgi/l/email-protection#52223d21263f3321263720123e3d31333e3a3d2126">webmaster</a>.\r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n' +
+2026-05-07 05:01:16 -06:00:     '</p>\r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n' +
+2026-05-07 05:01:16 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<address>\r\n' +
+2026-05-07 05:01:16 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-07 05:01:16 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-07 05:01:16 -06:00:     '</address>\r\n' +
+2026-05-07 05:01:16 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-07 05:01:16 -06:00:     '</html>\r\n' +
+2026-05-07 05:01:16 -06:00:     '\r\n'
+2026-05-07 05:01:16 -06:00: }
+2026-05-07 11:20:17 -06:00: Error loading menu from API: ze {
+2026-05-07 11:20:17 -06:00:   headers: t {
+2026-05-07 11:20:17 -06:00:     headers: Map(13) {
+2026-05-07 11:20:17 -06:00:       'accept-ranges' => [Array],
+2026-05-07 11:20:17 -06:00:       'alt-svc' => [Array],
+2026-05-07 11:20:17 -06:00:       'cf-cache-status' => [Array],
+2026-05-07 11:20:17 -06:00:       'cf-ray' => [Array],
+2026-05-07 11:20:17 -06:00:       'connection' => [Array],
+2026-05-07 11:20:17 -06:00:       'content-language' => [Array],
+2026-05-07 11:20:17 -06:00:       'content-type' => [Array],
+2026-05-07 11:20:17 -06:00:       'date' => [Array],
+2026-05-07 11:20:17 -06:00:       'nel' => [Array],
+2026-05-07 11:20:17 -06:00:       'report-to' => [Array],
+2026-05-07 11:20:17 -06:00:       'server' => [Array],
+2026-05-07 11:20:17 -06:00:       'transfer-encoding' => [Array],
+2026-05-07 11:20:17 -06:00:       'vary' => [Array]
+2026-05-07 11:20:17 -06:00:     },
+2026-05-07 11:20:17 -06:00:     normalizedNames: Map(13) {
+2026-05-07 11:20:17 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-07 11:20:17 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-07 11:20:17 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-07 11:20:17 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-07 11:20:17 -06:00:       'connection' => 'connection',
+2026-05-07 11:20:17 -06:00:       'content-language' => 'content-language',
+2026-05-07 11:20:17 -06:00:       'content-type' => 'content-type',
+2026-05-07 11:20:17 -06:00:       'date' => 'date',
+2026-05-07 11:20:17 -06:00:       'nel' => 'nel',
+2026-05-07 11:20:17 -06:00:       'report-to' => 'report-to',
+2026-05-07 11:20:17 -06:00:       'server' => 'server',
+2026-05-07 11:20:17 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-07 11:20:17 -06:00:       'vary' => 'vary'
+2026-05-07 11:20:17 -06:00:     },
+2026-05-07 11:20:17 -06:00:     lazyInit: undefined,
+2026-05-07 11:20:17 -06:00:     lazyUpdate: null
+2026-05-07 11:20:17 -06:00:   },
+2026-05-07 11:20:17 -06:00:   status: 503,
+2026-05-07 11:20:17 -06:00:   statusText: 'Service Unavailable',
+2026-05-07 11:20:17 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-07 11:20:17 -06:00:   ok: false,
+2026-05-07 11:20:17 -06:00:   type: undefined,
+2026-05-07 11:20:17 -06:00:   redirected: false,
+2026-05-07 11:20:17 -06:00:   name: 'HttpErrorResponse',
+2026-05-07 11:20:17 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-07 11:20:17 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-07 11:20:17 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-07 11:20:17 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-07 11:20:17 -06:00:     '<head>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-07 11:20:17 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-07 11:20:17 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-07 11:20:17 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-07 11:20:17 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-07 11:20:17 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-07 11:20:17 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-07 11:20:17 -06:00:     '</head>\r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n' +
+2026-05-07 11:20:17 -06:00:     '<body>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<p>\r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n' +
+2026-05-07 11:20:17 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-07 11:20:17 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-07 11:20:17 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n' +
+2026-05-07 11:20:17 -06:00:     '</p>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<p>\r\n' +
+2026-05-07 11:20:17 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-07 11:20:17 -06:00:     'the <a href="/cdn-cgi/l/email-protection#d3a3bca0a7beb2a0a7b6a193bfbcb0b2bfbbbca0a7">webmaster</a>.\r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n' +
+2026-05-07 11:20:17 -06:00:     '</p>\r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n' +
+2026-05-07 11:20:17 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<address>\r\n' +
+2026-05-07 11:20:17 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-07 11:20:17 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-07 11:20:17 -06:00:     '</address>\r\n' +
+2026-05-07 11:20:17 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-07 11:20:17 -06:00:     '</html>\r\n' +
+2026-05-07 11:20:17 -06:00:     '\r\n'
+2026-05-07 11:20:17 -06:00: }
+2026-05-07 19:19:03 -06:00: Error loading menu from API: ze {
+2026-05-07 19:19:03 -06:00:   headers: t {
+2026-05-07 19:19:03 -06:00:     headers: Map(13) {
+2026-05-07 19:19:03 -06:00:       'accept-ranges' => [Array],
+2026-05-07 19:19:03 -06:00:       'alt-svc' => [Array],
+2026-05-07 19:19:03 -06:00:       'cf-cache-status' => [Array],
+2026-05-07 19:19:03 -06:00:       'cf-ray' => [Array],
+2026-05-07 19:19:03 -06:00:       'connection' => [Array],
+2026-05-07 19:19:03 -06:00:       'content-language' => [Array],
+2026-05-07 19:19:03 -06:00:       'content-type' => [Array],
+2026-05-07 19:19:03 -06:00:       'date' => [Array],
+2026-05-07 19:19:03 -06:00:       'nel' => [Array],
+2026-05-07 19:19:03 -06:00:       'report-to' => [Array],
+2026-05-07 19:19:03 -06:00:       'server' => [Array],
+2026-05-07 19:19:03 -06:00:       'transfer-encoding' => [Array],
+2026-05-07 19:19:03 -06:00:       'vary' => [Array]
+2026-05-07 19:19:03 -06:00:     },
+2026-05-07 19:19:03 -06:00:     normalizedNames: Map(13) {
+2026-05-07 19:19:03 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-07 19:19:03 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-07 19:19:03 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-07 19:19:03 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-07 19:19:03 -06:00:       'connection' => 'connection',
+2026-05-07 19:19:03 -06:00:       'content-language' => 'content-language',
+2026-05-07 19:19:03 -06:00:       'content-type' => 'content-type',
+2026-05-07 19:19:03 -06:00:       'date' => 'date',
+2026-05-07 19:19:03 -06:00:       'nel' => 'nel',
+2026-05-07 19:19:03 -06:00:       'report-to' => 'report-to',
+2026-05-07 19:19:03 -06:00:       'server' => 'server',
+2026-05-07 19:19:03 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-07 19:19:03 -06:00:       'vary' => 'vary'
+2026-05-07 19:19:03 -06:00:     },
+2026-05-07 19:19:03 -06:00:     lazyInit: undefined,
+2026-05-07 19:19:03 -06:00:     lazyUpdate: null
+2026-05-07 19:19:03 -06:00:   },
+2026-05-07 19:19:03 -06:00:   status: 503,
+2026-05-07 19:19:03 -06:00:   statusText: 'Service Unavailable',
+2026-05-07 19:19:03 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-07 19:19:03 -06:00:   ok: false,
+2026-05-07 19:19:03 -06:00:   type: undefined,
+2026-05-07 19:19:03 -06:00:   redirected: false,
+2026-05-07 19:19:03 -06:00:   name: 'HttpErrorResponse',
+2026-05-07 19:19:03 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-07 19:19:03 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-07 19:19:03 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-07 19:19:03 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-07 19:19:03 -06:00:     '<head>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-07 19:19:03 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-07 19:19:03 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-07 19:19:03 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-07 19:19:03 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-07 19:19:03 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-07 19:19:03 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-07 19:19:03 -06:00:     '</head>\r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n' +
+2026-05-07 19:19:03 -06:00:     '<body>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<p>\r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n' +
+2026-05-07 19:19:03 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-07 19:19:03 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-07 19:19:03 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n' +
+2026-05-07 19:19:03 -06:00:     '</p>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<p>\r\n' +
+2026-05-07 19:19:03 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-07 19:19:03 -06:00:     'the <a href="/cdn-cgi/l/email-protection#fb8b94888f969a888f9e89bb9794989a979394888f">webmaster</a>.\r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n' +
+2026-05-07 19:19:03 -06:00:     '</p>\r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n' +
+2026-05-07 19:19:03 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<address>\r\n' +
+2026-05-07 19:19:03 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-07 19:19:03 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-07 19:19:03 -06:00:     '</address>\r\n' +
+2026-05-07 19:19:03 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-07 19:19:03 -06:00:     '</html>\r\n' +
+2026-05-07 19:19:03 -06:00:     '\r\n'
+2026-05-07 19:19:03 -06:00: }
+2026-05-08 01:44:01 -06:00: Error loading menu from API: ze {
+2026-05-08 01:44:01 -06:00:   headers: t {
+2026-05-08 01:44:01 -06:00:     headers: Map(13) {
+2026-05-08 01:44:01 -06:00:       'accept-ranges' => [Array],
+2026-05-08 01:44:01 -06:00:       'alt-svc' => [Array],
+2026-05-08 01:44:01 -06:00:       'cf-cache-status' => [Array],
+2026-05-08 01:44:01 -06:00:       'cf-ray' => [Array],
+2026-05-08 01:44:01 -06:00:       'connection' => [Array],
+2026-05-08 01:44:01 -06:00:       'content-language' => [Array],
+2026-05-08 01:44:01 -06:00:       'content-type' => [Array],
+2026-05-08 01:44:01 -06:00:       'date' => [Array],
+2026-05-08 01:44:01 -06:00:       'nel' => [Array],
+2026-05-08 01:44:01 -06:00:       'report-to' => [Array],
+2026-05-08 01:44:01 -06:00:       'server' => [Array],
+2026-05-08 01:44:01 -06:00:       'transfer-encoding' => [Array],
+2026-05-08 01:44:01 -06:00:       'vary' => [Array]
+2026-05-08 01:44:01 -06:00:     },
+2026-05-08 01:44:01 -06:00:     normalizedNames: Map(13) {
+2026-05-08 01:44:01 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-08 01:44:01 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-08 01:44:01 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-08 01:44:01 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-08 01:44:01 -06:00:       'connection' => 'connection',
+2026-05-08 01:44:01 -06:00:       'content-language' => 'content-language',
+2026-05-08 01:44:01 -06:00:       'content-type' => 'content-type',
+2026-05-08 01:44:01 -06:00:       'date' => 'date',
+2026-05-08 01:44:01 -06:00:       'nel' => 'nel',
+2026-05-08 01:44:01 -06:00:       'report-to' => 'report-to',
+2026-05-08 01:44:01 -06:00:       'server' => 'server',
+2026-05-08 01:44:01 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-08 01:44:01 -06:00:       'vary' => 'vary'
+2026-05-08 01:44:01 -06:00:     },
+2026-05-08 01:44:01 -06:00:     lazyInit: undefined,
+2026-05-08 01:44:01 -06:00:     lazyUpdate: null
+2026-05-08 01:44:01 -06:00:   },
+2026-05-08 01:44:01 -06:00:   status: 503,
+2026-05-08 01:44:01 -06:00:   statusText: 'Service Unavailable',
+2026-05-08 01:44:01 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-08 01:44:01 -06:00:   ok: false,
+2026-05-08 01:44:01 -06:00:   type: undefined,
+2026-05-08 01:44:01 -06:00:   redirected: false,
+2026-05-08 01:44:01 -06:00:   name: 'HttpErrorResponse',
+2026-05-08 01:44:01 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-08 01:44:01 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-08 01:44:01 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-08 01:44:01 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-08 01:44:01 -06:00:     '<head>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-08 01:44:01 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-08 01:44:01 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-08 01:44:01 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-08 01:44:01 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-08 01:44:01 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-08 01:44:01 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-08 01:44:01 -06:00:     '</head>\r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n' +
+2026-05-08 01:44:01 -06:00:     '<body>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<p>\r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n' +
+2026-05-08 01:44:01 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-08 01:44:01 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-08 01:44:01 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n' +
+2026-05-08 01:44:01 -06:00:     '</p>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<p>\r\n' +
+2026-05-08 01:44:01 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-08 01:44:01 -06:00:     'the <a href="/cdn-cgi/l/email-protection#adddc2ded9c0ccded9c8dfedc1c2ceccc1c5c2ded9">webmaster</a>.\r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n' +
+2026-05-08 01:44:01 -06:00:     '</p>\r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n' +
+2026-05-08 01:44:01 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<address>\r\n' +
+2026-05-08 01:44:01 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-08 01:44:01 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-08 01:44:01 -06:00:     '</address>\r\n' +
+2026-05-08 01:44:01 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-08 01:44:01 -06:00:     '</html>\r\n' +
+2026-05-08 01:44:01 -06:00:     '\r\n'
+2026-05-08 01:44:01 -06:00: }
+2026-05-08 08:09:50 -06:00: Error loading menu from API: ze {
+2026-05-08 08:09:50 -06:00:   headers: t {
+2026-05-08 08:09:50 -06:00:     headers: Map(13) {
+2026-05-08 08:09:50 -06:00:       'accept-ranges' => [Array],
+2026-05-08 08:09:50 -06:00:       'alt-svc' => [Array],
+2026-05-08 08:09:50 -06:00:       'cf-cache-status' => [Array],
+2026-05-08 08:09:50 -06:00:       'cf-ray' => [Array],
+2026-05-08 08:09:50 -06:00:       'connection' => [Array],
+2026-05-08 08:09:50 -06:00:       'content-language' => [Array],
+2026-05-08 08:09:50 -06:00:       'content-type' => [Array],
+2026-05-08 08:09:50 -06:00:       'date' => [Array],
+2026-05-08 08:09:50 -06:00:       'nel' => [Array],
+2026-05-08 08:09:50 -06:00:       'report-to' => [Array],
+2026-05-08 08:09:50 -06:00:       'server' => [Array],
+2026-05-08 08:09:50 -06:00:       'transfer-encoding' => [Array],
+2026-05-08 08:09:50 -06:00:       'vary' => [Array]
+2026-05-08 08:09:50 -06:00:     },
+2026-05-08 08:09:50 -06:00:     normalizedNames: Map(13) {
+2026-05-08 08:09:50 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-08 08:09:50 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-08 08:09:50 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-08 08:09:50 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-08 08:09:50 -06:00:       'connection' => 'connection',
+2026-05-08 08:09:50 -06:00:       'content-language' => 'content-language',
+2026-05-08 08:09:50 -06:00:       'content-type' => 'content-type',
+2026-05-08 08:09:50 -06:00:       'date' => 'date',
+2026-05-08 08:09:50 -06:00:       'nel' => 'nel',
+2026-05-08 08:09:50 -06:00:       'report-to' => 'report-to',
+2026-05-08 08:09:50 -06:00:       'server' => 'server',
+2026-05-08 08:09:50 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-08 08:09:50 -06:00:       'vary' => 'vary'
+2026-05-08 08:09:50 -06:00:     },
+2026-05-08 08:09:50 -06:00:     lazyInit: undefined,
+2026-05-08 08:09:50 -06:00:     lazyUpdate: null
+2026-05-08 08:09:50 -06:00:   },
+2026-05-08 08:09:50 -06:00:   status: 503,
+2026-05-08 08:09:50 -06:00:   statusText: 'Service Unavailable',
+2026-05-08 08:09:50 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-08 08:09:50 -06:00:   ok: false,
+2026-05-08 08:09:50 -06:00:   type: undefined,
+2026-05-08 08:09:50 -06:00:   redirected: false,
+2026-05-08 08:09:50 -06:00:   name: 'HttpErrorResponse',
+2026-05-08 08:09:50 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-08 08:09:50 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-08 08:09:50 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-08 08:09:50 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-08 08:09:50 -06:00:     '<head>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-08 08:09:50 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-08 08:09:50 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-08 08:09:50 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-08 08:09:50 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-08 08:09:50 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-08 08:09:50 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-08 08:09:50 -06:00:     '</head>\r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n' +
+2026-05-08 08:09:50 -06:00:     '<body>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<p>\r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n' +
+2026-05-08 08:09:50 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-08 08:09:50 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-08 08:09:50 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n' +
+2026-05-08 08:09:50 -06:00:     '</p>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<p>\r\n' +
+2026-05-08 08:09:50 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-08 08:09:50 -06:00:     'the <a href="/cdn-cgi/l/email-protection#65150a161108041611001725090a0604090d0a1611">webmaster</a>.\r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n' +
+2026-05-08 08:09:50 -06:00:     '</p>\r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n' +
+2026-05-08 08:09:50 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<address>\r\n' +
+2026-05-08 08:09:50 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-08 08:09:50 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-08 08:09:50 -06:00:     '</address>\r\n' +
+2026-05-08 08:09:50 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-08 08:09:50 -06:00:     '</html>\r\n' +
+2026-05-08 08:09:50 -06:00:     '\r\n'
+2026-05-08 08:09:50 -06:00: }
+2026-05-08 19:36:19 -06:00: Error loading menu from API: ze {
+2026-05-08 19:36:19 -06:00:   headers: t {
+2026-05-08 19:36:19 -06:00:     headers: Map(13) {
+2026-05-08 19:36:19 -06:00:       'accept-ranges' => [Array],
+2026-05-08 19:36:19 -06:00:       'alt-svc' => [Array],
+2026-05-08 19:36:19 -06:00:       'cf-cache-status' => [Array],
+2026-05-08 19:36:19 -06:00:       'cf-ray' => [Array],
+2026-05-08 19:36:19 -06:00:       'connection' => [Array],
+2026-05-08 19:36:19 -06:00:       'content-language' => [Array],
+2026-05-08 19:36:19 -06:00:       'content-type' => [Array],
+2026-05-08 19:36:19 -06:00:       'date' => [Array],
+2026-05-08 19:36:19 -06:00:       'nel' => [Array],
+2026-05-08 19:36:19 -06:00:       'report-to' => [Array],
+2026-05-08 19:36:19 -06:00:       'server' => [Array],
+2026-05-08 19:36:19 -06:00:       'transfer-encoding' => [Array],
+2026-05-08 19:36:19 -06:00:       'vary' => [Array]
+2026-05-08 19:36:19 -06:00:     },
+2026-05-08 19:36:19 -06:00:     normalizedNames: Map(13) {
+2026-05-08 19:36:19 -06:00:       'accept-ranges' => 'accept-ranges',
+2026-05-08 19:36:19 -06:00:       'alt-svc' => 'alt-svc',
+2026-05-08 19:36:19 -06:00:       'cf-cache-status' => 'cf-cache-status',
+2026-05-08 19:36:19 -06:00:       'cf-ray' => 'cf-ray',
+2026-05-08 19:36:19 -06:00:       'connection' => 'connection',
+2026-05-08 19:36:19 -06:00:       'content-language' => 'content-language',
+2026-05-08 19:36:19 -06:00:       'content-type' => 'content-type',
+2026-05-08 19:36:19 -06:00:       'date' => 'date',
+2026-05-08 19:36:19 -06:00:       'nel' => 'nel',
+2026-05-08 19:36:19 -06:00:       'report-to' => 'report-to',
+2026-05-08 19:36:19 -06:00:       'server' => 'server',
+2026-05-08 19:36:19 -06:00:       'transfer-encoding' => 'transfer-encoding',
+2026-05-08 19:36:19 -06:00:       'vary' => 'vary'
+2026-05-08 19:36:19 -06:00:     },
+2026-05-08 19:36:19 -06:00:     lazyInit: undefined,
+2026-05-08 19:36:19 -06:00:     lazyUpdate: null
+2026-05-08 19:36:19 -06:00:   },
+2026-05-08 19:36:19 -06:00:   status: 503,
+2026-05-08 19:36:19 -06:00:   statusText: 'Service Unavailable',
+2026-05-08 19:36:19 -06:00:   url: 'https://portal.lovable.com.hn/lovableAdmin/api/layout',
+2026-05-08 19:36:19 -06:00:   ok: false,
+2026-05-08 19:36:19 -06:00:   type: undefined,
+2026-05-08 19:36:19 -06:00:   redirected: false,
+2026-05-08 19:36:19 -06:00:   name: 'HttpErrorResponse',
+2026-05-08 19:36:19 -06:00:   message: 'Http failure response for https://portal.lovable.com.hn/lovableAdmin/api/layout: 503 Service Unavailable',
+2026-05-08 19:36:19 -06:00:   error: '<?xml version="1.0" encoding="UTF-8"?>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n' +
+2026-05-08 19:36:19 -06:00:     '  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">\r\n' +
+2026-05-08 19:36:19 -06:00:     '<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">\r\n' +
+2026-05-08 19:36:19 -06:00:     '<head>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<title>Service unavailable!</title>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<link rev="made" href="mailto:postmaster@localhost" />\r\n' +
+2026-05-08 19:36:19 -06:00:     '<style type="text/css"><!--/*--><![CDATA[/*><!--*/ \r\n' +
+2026-05-08 19:36:19 -06:00:     '    body { color: #000000; background-color: #FFFFFF; }\r\n' +
+2026-05-08 19:36:19 -06:00:     '    a:link { color: #0000CC; }\r\n' +
+2026-05-08 19:36:19 -06:00:     '    p, address {margin-left: 3em;}\r\n' +
+2026-05-08 19:36:19 -06:00:     '    span {font-size: smaller;}\r\n' +
+2026-05-08 19:36:19 -06:00:     '/*]]>*/--></style>\r\n' +
+2026-05-08 19:36:19 -06:00:     '</head>\r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n' +
+2026-05-08 19:36:19 -06:00:     '<body>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<h1>Service unavailable!</h1>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<p>\r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n' +
+2026-05-08 19:36:19 -06:00:     '    The server is temporarily unable to service your\r\n' +
+2026-05-08 19:36:19 -06:00:     '    request due to maintenance downtime or capacity\r\n' +
+2026-05-08 19:36:19 -06:00:     '    problems. Please try again later. \r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n' +
+2026-05-08 19:36:19 -06:00:     '</p>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<p>\r\n' +
+2026-05-08 19:36:19 -06:00:     'If you think this is a server error, please contact\r\n' +
+2026-05-08 19:36:19 -06:00:     'the <a href="/cdn-cgi/l/email-protection#c3b3acb0b7aea2b0b7a6b183afaca0a2afabacb0b7">webmaster</a>.\r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n' +
+2026-05-08 19:36:19 -06:00:     '</p>\r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n' +
+2026-05-08 19:36:19 -06:00:     '<h2>Error 503</h2>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<address>\r\n' +
+2026-05-08 19:36:19 -06:00:     '  <a href="/">portal.lovable.com.hn</a><br />\r\n' +
+2026-05-08 19:36:19 -06:00:     '  <span>Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.4</span>\r\n' +
+2026-05-08 19:36:19 -06:00:     '</address>\r\n' +
+2026-05-08 19:36:19 -06:00:     '<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>\r\n' +
+2026-05-08 19:36:19 -06:00:     '</html>\r\n' +
+2026-05-08 19:36:19 -06:00:     '\r\n'
+2026-05-08 19:36:19 -06:00: }

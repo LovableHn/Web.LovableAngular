@@ -1,0 +1,26 @@
+.card-dark {
+  background-color: #3b3b3b !important;
+  color: #fff !important;
+}
+
+.card-dark .p-card-title,
+.card-dark .p-card-content,
+.card-dark .p-card-subtitle {
+  color: #fff !important;
+}
+
+.container-lealtad {
+  width: 100%;
+  max-width: 850px;
+  margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 768px) {
+  .container-lealtad {
+    margin-top: 0.5rem;
+  }
+}
+
+/*
+
+*/

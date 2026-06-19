@@ -1,0 +1,73 @@
+<p-card header="Sincronizacion de clientes">
+    <ng-template #header>
+        <p-breadcrumb [model]="breadcrumbItems()" [style]="{'padding': '10px'}"></p-breadcrumb>
+    </ng-template>
+    <div class="row align-items-end g-2">
+        <div class="col-auto">
+            <label for="cliente" class="form-label">Cliente Id</label>
+            <input id="cliente" type="text" pInputText [(ngModel)]="cliente" [disabled]="todosClientes" class="form-control" />
+        </div>
+        
+        <div class="col-auto">
+            <label for="countryCode" class="form-label">País</label>
+            <p-select 
+                id="countryCode"
+                [(ngModel)]="countryCode" 
+                [options]="countries()" 
+                optionLabel="label" 
+                optionValue="value"
+                placeholder="Seleccione un país"
+                class="w-100"
+                fluid>
+            </p-select>
+        </div>
+
+        
+        <div class="col-auto">
+            <label for="tipoSincronizacion" class="form-label">Tipo de sincronización</label>
+            <p-select 
+                id="tipoSincronizacion"
+                [(ngModel)]="tipoSincronizacion" 
+                (ngModelChange)="onTipoSincronizacionChange($event)"
+                [options]="tiposSincronizacion()" 
+                optionLabel="label" 
+                optionValue="value"
+                placeholder="Seleccione un tipo"
+                class="w-100"
+                fluid>
+            </p-select>
+        </div>
+        
+        @if (tipoSincronizacion === 'shopify-to-prod') {
+            <div class="col-auto">
+                <label for="todosClientes" class="form-label">Todos los clientes</label>
+                <p-toggleswitch  
+                    id="todosClientes"
+                    [(ngModel)]="todosClientes">
+                </p-toggleswitch> 
+            </div>
+        }
+
+        
+        <div class="col-auto">
+            <label class="form-label d-block">&nbsp;</label>
+            <p-button label="Sincronizar" (onClick)="sincronizarCliente()"></p-button>
+        </div>
+        <div class="col-auto">
+            <label class="form-label d-block">&nbsp;</label>
+            <p-button label="limpiar" severity="danger"  (onClick)="log.set([])"></p-button>
+        </div>
+    </div>
+      
+    <h3 class="mt-3">Terminal de logs</h3>
+    <div class="card">
+        <div class="mt-3">
+            <ul>@for (item of log(); track item.step) {                
+                <li>{{ item.step }}</li>
+                } @empty {
+                <li>There are no items.</li>}
+            </ul>
+        </div>
+    </div>
+</p-card>
+

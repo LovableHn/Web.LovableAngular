@@ -1,0 +1,126 @@
+<p-card>
+    <ng-template #header>
+        <p-breadcrumb [model]="breadcrumbItems()" [style]="{'padding': '10px'}"></p-breadcrumb>
+    </ng-template>
+    <h4>Clientes</h4>
+    <div class="row pt-2 pb-3 align-items-center">
+        <div class="col-auto">
+            <span class="me-2 fw-bold">País:</span>
+            <p-select id="pais" [options]="paises" [(ngModel)]="paisSeleccionado" (onChange)="onChangePais()"
+                [style]="{'min-width': '200px'}"></p-select>
+        </div>
+    </div>
+    <div class="col-auto">
+        <p-button label="Recuperación Backup" icon="pi pi-database" severity="info" (onClick)="openRecuperacionModal()"
+            class="me-2" />
+        <p-button label="Buscar en Shopify" icon="pi pi-shopping-cart" severity="help" (onClick)="openShopifyModal()"
+            class="me-2" />
+        <p-button label="Clientes Repetidos" icon="pi pi-users" severity="warn" (onClick)="openRepetidosModal()"
+            class="me-2" />
+    </div>
+    <p-table #tableClientes [value]="dataSource()" [paginator]="true" [rows]="10"
+        [rowsPerPageOptions]="[10, 25, 50, 100]" [scrollable]="true" [loading]="loading()"
+        [globalFilterFields]="['CODCLI','NOMCLI','SITWEB','RTNCLI','IDECLI','EMAIL','DIRECC','TELNUM','FECHAS','ESTADO','CTRSIN','CODCL1','CODCL2','CODASE','ASI400','GRUCLI','FECINS','FECREA','CLICRE','LICRDI','DIAPLA','NIPEMA','REFERI']"
+        stripedRows scrollHeight="550px">
+
+        <ng-template pTemplate="caption">
+            <div class="row align-items-end g-2">
+
+                <div class="col-auto me-auto">
+                    <p-multiselect display="chip" [options]="columnas" [(ngModel)]="columnasSeleccionadas"
+                        (onChange)="hideRows($event)" optionLabel="header"
+                        selectedItemsLabel="Ocultar / Mostrar columnas" [style]="{ 'min-width': '200px' }"
+                        placeholder="Ocultar / Mostrar columnas" />
+                </div>
+
+
+                <div class="col-auto">
+                    <p-iconfield iconPosition="left" class="ml-auto">
+                        <p-inputicon>
+                            <i class="pi pi-search"></i>
+                        </p-inputicon>
+                        <input style="padding-top:10px" pInputText type="text" (input)="onSearch($event)"
+                            placeholder="Buscar..." />
+                    </p-iconfield>
+                </div>
+
+            </div>
+        </ng-template>
+
+        <ng-template pTemplate="header">
+            <tr>
+                <th pSortableColumn="CODCLI">Codigo <p-sortIcon field="CODCLI" /></th>
+                <th pSortableColumn="NOMCLI">Nombre <p-sortIcon field="NOMCLI" /></th>
+                <th pSortableColumn="SITWEB">Sitio Web <p-sortIcon field="SITWEB" /></th>
+                <th pSortableColumn="EMAIL">Email <p-sortIcon field="EMAIL" /></th>
+                <th pSortableColumn="DIRECC">Direccion <p-sortIcon field="DIRECC" /></th>
+                <th pSortableColumn="TELNUM">Telefono <p-sortIcon field="TELNUM" /></th>
+                <th pSortableColumn="RTNCLI">RTN <p-sortIcon field="RTNCLI" /></th>
+                <th pSortableColumn="IDECLI">Identidad <p-sortIcon field="IDECLI" /></th>
+                <th pSortableColumn="FECHAS">Fecha Creacion <p-sortIcon field="FECHAS" /></th>
+                <th pSortableColumn="ESTADO">Estado <p-sortIcon field="ESTADO" /></th>
+                <th pSortableColumn="CTRSIN">Contacto <p-sortIcon field="CTRSIN" /></th>
+                <th pSortableColumn="CODCL1">Codigo 1 <p-sortIcon field="CODCL1" /></th>
+                <th pSortableColumn="CODCL2">Codigo 2 <p-sortIcon field="CODCL2" /></th>
+                <th pSortableColumn="CODASE">Aseguradora <p-sortIcon field="CODASE" /></th>
+                <th pSortableColumn="ASI400">ASI 400 <p-sortIcon field="ASI400" /></th>
+                <th pSortableColumn="GRUCLI">Grupo <p-sortIcon field="GRUCLI" /></th>
+                <th pSortableColumn="FECINS">Fecha Inscripcion <p-sortIcon field="FECINS" /></th>
+                <th pSortableColumn="FECREA">Fecha Creacion <p-sortIcon field="FECREA" /></th>
+                <th pSortableColumn="CLICRE">Cliente Creador <p-sortIcon field="CLICRE" /></th>
+                <th pSortableColumn="LICRDI">Licencia RDI <p-sortIcon field="LICRDI" /></th>
+                <th pSortableColumn="DIAPLA">Dias de Plazo <p-sortIcon field="DIAPLA" /></th>
+                <th pSortableColumn="NIPEMA">NIP Email <p-sortIcon field="NIPEMA" /></th>
+                <th pSortableColumn="REFERI">Referido <p-sortIcon field="REFERI" /></th>
+                <th pSortableColumn="CONCLI">Contacto <p-sortIcon field="CONCLI" /></th>
+            </tr>
+        </ng-template>
+
+        <ng-template pTemplate="body" let-cliente>
+            <tr>
+                <td>{{ cliente.CODCLI }}</td>
+                <td>{{ cliente.NOMCLI }}</td>
+                <td>{{ cliente.SITWEB }}</td>
+                <td>{{ cliente.EMAIL }}</td>
+                <td>{{ cliente.DIRECC }}</td>
+                <td>{{ cliente.TELNUM }}</td>
+                <td>{{ cliente.RTNCLI }}</td>
+                <td>{{ cliente.IDECLI }}</td>
+                <td>{{ cliente.FECHAS }}</td>
+                <td>
+                    <p-tag [severity]="cliente.ESTADO === 'E' ? 'danger' : 'success'"
+                        [value]="cliente.ESTADO === 'E' ? 'Inactivo' : 'Activo'">
+                    </p-tag>
+                </td>
+                <td>{{ cliente.CTRSIN }}</td>
+                <td>{{ cliente.CODCL1 }}</td>
+                <td>{{ cliente.CODCL2 }}</td>
+                <td>{{ cliente.CODASE }}</td>
+                <td>{{ cliente.ASI400 }}</td>
+                <td>{{ cliente.GRUCLI }}</td>
+                <td>{{ cliente.FECINS }}</td>
+                <td>{{ cliente.FECREA }}</td>
+                <td>{{ cliente.CLICRE }}</td>
+                <td>{{ cliente.LICRDI }}</td>
+                <td>{{ cliente.DIAPLA }}</td>
+                <td>{{ cliente.NIPEMA }}</td>
+                <td>{{ cliente.REFERI }}</td>
+                <td>{{ cliente.CONCLI }}</td>
+            </tr>
+        </ng-template>
+
+        <ng-template pTemplate="emptymessage">
+            <tr>
+                <td colspan="9" class="text-center">No se encontraron clientes.</td>
+            </tr>
+        </ng-template>
+
+    </p-table>
+</p-card>
+
+<app-recuperacion-backup [visible]="showRecuperacionModal()"
+    (onHide)="closeRecuperacionModal()"></app-recuperacion-backup>
+
+<app-shopify-cliente [visible]="showShopifyModal()" (onHide)="closeShopifyModal()"></app-shopify-cliente>
+
+<app-clientes-repetidos [visible]="showRepetidosModal()" (onHide)="closeRepetidosModal()"></app-clientes-repetidos>

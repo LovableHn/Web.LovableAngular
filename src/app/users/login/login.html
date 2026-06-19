@@ -1,0 +1,65 @@
+<div class="container-fluid">
+  <div class="row">
+    <!-- Left Column: Form -->
+    <div class="col-md-6 col-sm-12">
+
+      <div class="d-flex  justify-content-center align-items-center vh-100">
+        <div class=" justify-center">
+
+          <div class="mb-5">
+            <img src="/img/lovableLogo.png" alt="Lovable Logo" height="60" class="">
+          </div>
+
+          <h4>Inicia Sesión</h4>
+          <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="d-grid gap-3 w-full">
+
+            <div class="p-2">
+              <p-inputGroup>
+                <p-inputGroupAddon>
+                  <i class="pi pi-user text-500"></i>
+                </p-inputGroupAddon>
+                <input id="user" type="text" pInputText formControlName="user" class="text-uppercase w-full"
+                  placeholder="Usuario" [autofocus]="true" />
+              </p-inputGroup>
+              @if (isInvalid('user')) {
+              <p-message severity="error" size="small" variant="simple">Ingrese un usuario.</p-message>
+              }
+            </div>
+
+            <!-- Password Input -->
+            <div class="p-2">
+              <p-inputGroup>
+                <p-inputGroupAddon>
+                  <i class="pi pi-lock text-500"></i>
+                </p-inputGroupAddon>
+                <input id="password" type="password" pInputText formControlName="password" class="w-full"
+                  placeholder="Contraseña" />
+              </p-inputGroup>
+              @if (isInvalid('password')) {
+              <p-message severity="error" size="small" variant="simple">Ingrese una contraseña.</p-message>
+              }
+            </div>
+
+            @if (errorMessage()) {
+            <p-message severity="error" size="small" variant="simple">{{ errorMessage() }}</p-message>
+            }
+
+            <!-- Submit Button -->
+            <button pButton severity="secondary" type="submit"><span pButtonLabel>Ingresar</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Animated Background Carousel -->
+    <div class="col-md-6 d-none d-md-block vh-100 p-0 overflow-hidden">
+      <p-galleria [value]="carouselImages()" [numVisible]="5" [circular]="true" [autoPlay]="true"
+        [transitionInterval]="10000" [showItemNavigators]="false" [showThumbnails]="false" [showIndicators]="false"
+        styleClass="w-100 h-100" [containerStyle]="{'width': '100%', 'height': '100%'}">
+        <ng-template #item let-item>
+          <img [src]="item" style="width: 100%; height: 100vh; object-fit: cover; display: block;" />
+        </ng-template>
+      </p-galleria>
+    </div>
+  </div>
+</div>

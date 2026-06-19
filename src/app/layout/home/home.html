@@ -1,0 +1,28 @@
+<p-card >
+    <div class="home-container">
+
+        <!-- Bienvenida -->
+        <div class="welcome-section">
+            <h1 class="text-3xl font-bold mb-2">Bienvenido, {{ userName }}</h1>
+            <p class="text-lg text-gray-600">Este es tu panel administrativo.</p>
+        </div>
+
+        <hr class="my-4"/>
+
+        <!-- Pantallas recientes -->
+        <h2 class="text-2xl font-bold mb-3">Pantallas recientemente actualizadas</h2>
+
+        <div class="grid gap-4 md:grid-cols-2">
+            @for (item of recentScreens; track $index) {
+                <p-card class="mt-3">
+                        <h3 class="text-xl font-semibold">{{ item.title }}</h3>
+
+                    <p>{{ item.description }}</p>
+
+                    <p-button label="Abrir" [routerLink]="item.link"></p-button>
+                </p-card>
+            }
+        </div>
+    </div>
+
+</p-card>

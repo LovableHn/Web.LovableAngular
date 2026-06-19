@@ -1,0 +1,145 @@
+<p-card>
+    <ng-template #header>
+        <p-breadcrumb [model]="breadcrumbItems()" [style]="{'padding': '10px'}"></p-breadcrumb>
+    </ng-template>
+    <h4>Órdenes En Línea</h4>
+
+    <div class="row align-items-center">
+        <div class="col-auto">
+            <span class="me-2 fw-bold">País:</span>
+            <p-select id="pais" [options]="paises" [(ngModel)]="paisSeleccionado" (onChange)="onChangePais()"
+                size="small"></p-select>
+        </div>
+    </div>
+
+    <p-table #tableOrdenes [value]="dataSource()" [paginator]="true" [rows]="10" dataKey="NUMORD"
+        [expandedRowKeys]="expandedRows" [rowsPerPageOptions]="[10, 25, 50, 100]" [scrollable]="true"
+        [loading]="loading()" [tableStyle]="{ 'min-width': '160rem' }"
+        [globalFilterFields]="['SITWEB', 'NUMORD', 'CODCLI', 'NOMCLI', 'DIRENV', 'METPAG', 'TOTUNI', 'SUBTOT', 'DESCUE', 'TIPDES', 'NOMDES', 'COSENV', 'IMPUES', 'TOTORD', 'FECHAS', 'ORDSTS']"
+        stripedRows scrollHeight="1050px">
+
+        <ng-template #caption>
+            <div class="row align-items-end g-2">
+                <div class="col-auto me-auto">
+                    <p-multiselect display="chip" [options]="columnas" [(ngModel)]="columnasSeleccionadas"
+                        (onChange)="hideRows($event)" optionLabel="header"
+                        selectedItemsLabel="Ocultar / Mostrar columnas" [style]="{ 'min-width': '200px' }"
+                        placeholder="Ocultar / Mostrar columnas" />
+                </div>
+                <div class="col-auto">
+                    <p-iconfield iconPosition="left" class="ml-auto">
+                        <p-inputicon>
+                            <i class="pi pi-search"></i>
+                        </p-inputicon>
+                        <input style="padding-top:10px" pInputText type="text" (input)="onSearch($event)"
+                            placeholder="Buscar..." />
+                    </p-iconfield>
+                </div>
+            </div>
+        </ng-template>
+
+        <ng-template #header>
+            <tr>
+                <th style="width: 1rem"></th>
+                <th pSortableColumn="SITWEB">Sitio Web <p-sortIcon field="SITWEB" /></th>
+                <th pSortableColumn="NUMORD">No. Orden <p-sortIcon field="NUMORD" /></th>
+                <th pSortableColumn="CODCLI">Código Cliente <p-sortIcon field="CODCLI" /></th>
+                <th pSortableColumn="NOMCLI">Nombre Cliente <p-sortIcon field="NOMCLI" /></th>
+                <th pSortableColumn="DIRENV">Dirección Envío <p-sortIcon field="DIRENV" /></th>
+                <th pSortableColumn="METPAG">Método Pago <p-sortIcon field="METPAG" /></th>
+                <th pSortableColumn="TOTUNI">Total Unidades <p-sortIcon field="TOTUNI" /></th>
+                <th pSortableColumn="SUBTOT">Subtotal <p-sortIcon field="SUBTOT" /></th>
+                <th pSortableColumn="DESCUE">Descuento <p-sortIcon field="DESCUE" /></th>
+                <th pSortableColumn="TIPDES">Tipo Descuento <p-sortIcon field="TIPDES" /></th>
+                <th pSortableColumn="NOMDES">Nombre Descuento <p-sortIcon field="NOMDES" /></th>
+                <th pSortableColumn="COSENV">Costo Envío <p-sortIcon field="COSENV" /></th>
+                <th pSortableColumn="IMPUES">Impuesto <p-sortIcon field="IMPUES" /></th>
+                <th pSortableColumn="TOTORD">Total Orden <p-sortIcon field="TOTORD" /></th>
+                <th pSortableColumn="FECHAS">Fecha <p-sortIcon field="FECHAS" /></th>
+                <th pSortableColumn="ORDSTS">Estado Orden <p-sortIcon field="ORDSTS" /></th>
+            </tr>
+        </ng-template>
+
+        <ng-template #body let-orden let-expanded="expanded">
+            <tr>
+                <td>
+                    <p-button type="button" pRipple [pRowToggler]="orden" [text]="true" [rounded]="true" [plain]="true"
+                        [icon]="expanded ? 'pi pi-chevron-down' : 'pi pi-chevron-right'" />
+                </td>
+                <td>{{ orden.SITWEB }}</td>
+                <td>{{ orden.NUMORD }}</td>
+                <td>{{ orden.CODCLI }}</td>
+                <td>{{ orden.NOMCLI }}</td>
+                <td>{{ orden.DIRENV }}</td>
+                <td>{{ orden.METPAG }}</td>
+                <td>{{ orden.TOTUNI }}</td>
+                <td>{{ orden.SUBTOT | currency:'HNL ' }}</td>
+                <td>{{ orden.DESCUE | currency:'HNL ' }}</td>
+                <td>{{ orden.TIPDES }}</td>
+                <td>{{ orden.NOMDES }}</td>
+                <td>{{ orden.COSENV | currency:'HNL ' }}</td>
+                <td>{{ orden.IMPUES | currency:'HNL ' }}</td>
+                <td class="fw-bold">{{ orden.TOTORD | currency:'HNL ' }}</td>
+                <td>{{ orden.FECHAS }}</td>
+                <td>
+                    <span
+                        [class]="'badge ' + (orden.ORDSTS === 'ERROR' ? 'bg-danger' : 
+                                               orden.ORDSTS === 'COMPLETADA' ? 'bg-success' : 
+                                               orden.ORDSTS === 'PENDIENTE' ? 'bg-warning text-dark' : 'bg-secondary')">
+                        {{ orden.ORDSTS }}
+                    </span>
+                </td>
+            </tr>
+        </ng-template>
+
+        <ng-template #expandedrow let-orden>
+            <tr>
+                <td colspan="17">
+                    <div class="p-2">
+                        <h5 class="mb-2">Detalles de Orden: <strong>{{ orden.NUMORD }}</strong></h5>
+                        <p-table [value]="orden.detalles" dataKey="SKU">
+                            <ng-template #header>
+            <tr>
+                <th pSortableColumn="SKU">SKU <p-sortIcon field="SKU" /></th>
+                <th pSortableColumn="UNIDAD">Unidades <p-sortIcon field="UNIDAD" /></th>
+                <th pSortableColumn="PRECIO">Precio <p-sortIcon field="PRECIO" /></th>
+                <th pSortableColumn="SUBTOT">Subtotal <p-sortIcon field="SUBTOT" /></th>
+                <th pSortableColumn="DESCUE">Descuento <p-sortIcon field="DESCUE" /></th>
+                <th pSortableColumn="TIPDES">Tipo Descuento <p-sortIcon field="TIPDES" /></th>
+                <th pSortableColumn="NOMDES">Nombre Descuento <p-sortIcon field="NOMDES" /></th>
+                <th pSortableColumn="IMPUES">Impuesto <p-sortIcon field="IMPUES" /></th>
+                <th pSortableColumn="TOTAL">Total <p-sortIcon field="TOTAL" /></th>
+            </tr>
+        </ng-template>
+        <ng-template #body let-detalle>
+            <tr>
+                <td>{{ detalle.SKU }}</td>
+                <td>{{ detalle.UNIDAD }}</td>
+                <td>{{ detalle.PRECIO | currency:'HNL ' }}</td>
+                <td>{{ detalle.SUBTOT | currency:'HNL ' }}</td>
+                <td>{{ detalle.DESCUE | currency:'HNL ' }}</td>
+                <td>{{ detalle.TIPDES }}</td>
+                <td>{{ detalle.NOMDES }}</td>
+                <td>{{ detalle.IMPUES | currency:'HNL ' }}</td>
+                <td class="fw-bold">{{ detalle.TOTAL | currency:'HNL ' }}</td>
+            </tr>
+        </ng-template>
+        <ng-template #emptymessage>
+            <tr>
+                <td colspan="9" class="text-center">No hay detalles para esta orden.</td>
+            </tr>
+        </ng-template>
+    </p-table>
+    </div>
+    </td>
+    </tr>
+    </ng-template>
+
+    <ng-template #emptymessage>
+        <tr>
+            <td colspan="17" class="text-center p-4">No se encontraron órdenes en línea para este país.</td>
+        </tr>
+    </ng-template>
+
+    </p-table>
+</p-card>

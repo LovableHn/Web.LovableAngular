@@ -1,0 +1,44 @@
+/* .planeacion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  font-weight: 500;
+  color: var(--p-text-color);
+  margin-bottom: 0.25rem;
+}
+
+.required {
+  color: var(--p-danger-color);
+}
+
+.form-field input.invalid,
+.form-field p-calendar.invalid,
+.form-field p-dropdown.invalid {
+  border-color: var(--p-danger-color);
+}
+
+*/
+/* Ajustes para el calendario
+::ng-deep .p-calendar {
+  width: 100%;
+}
+
+::ng-deep .p-calendar .p-inputtext {
+  width: 100%;
+}
+
+/* Ajustes para el dropdown 
+::ng-deep .p-dropdown {
+  width: 100%;
+} 
+*/

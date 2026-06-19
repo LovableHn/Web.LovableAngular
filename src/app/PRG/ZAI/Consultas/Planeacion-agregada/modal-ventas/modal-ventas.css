@@ -1,0 +1,121 @@
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--p-dialog-content-background, var(--p-surface-ground, #ffffff));
+  padding: 1rem 0;
+  align-self: flex-start;
+  height: fit-content;
+}
+
+.zai-vision-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+  background-color: var(--p-surface-ground, #ffffff);
+  z-index: 1000;
+}
+
+.total-row {
+  font-weight: bold;
+  background-color: var(--p-surface-100, #e9ecef) !important;
+}
+
+.total-row td {
+  font-weight: bold;
+}
+
+/* Colores de columnas - Header */
+::ng-deep .p-datatable-thead > tr > th.col-azul-celeste {
+  color: #1f8ab4 !important;
+}
+
+::ng-deep .p-datatable-thead > tr > th.col-cafe {
+  color: #916d40 !important;
+}
+
+::ng-deep .p-datatable-thead > tr > th.col-azul-oscuro {
+  color: #1E3A8A !important;
+}
+
+::ng-deep .p-datatable-thead > tr > th.col-rojo {
+  color: #DC2626 !important;
+}
+
+::ng-deep .p-datatable-thead > tr > th.col-violeta {
+  color: #8B5CF6 !important;
+}
+
+::ng-deep .p-datatable-thead > tr > th.col-verde {
+  color: #10B981 !important;
+}
+
+/* Colores de columnas - Body (aplicar solo si no es fila total) */
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr:not(.total-row) > td.col-azul-celeste,
+::ng-deep .p-datatable-tbody > tr:not(.total-row) > td.col-azul-celeste {
+  color: #1f8ab4 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr:not(.total-row) > td.col-cafe,
+::ng-deep .p-datatable-tbody > tr:not(.total-row) > td.col-cafe {
+  color: #916d40 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr:not(.total-row) > td.col-azul-oscuro,
+::ng-deep .p-datatable-tbody > tr:not(.total-row) > td.col-azul-oscuro {
+  color: #1E3A8A !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr:not(.total-row) > td.col-rojo,
+::ng-deep .p-datatable-tbody > tr:not(.total-row) > td.col-rojo {
+  color: #DC2626 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr:not(.total-row) > td.col-violeta,
+::ng-deep .p-datatable-tbody > tr:not(.total-row) > td.col-violeta {
+  color: #8B5CF6 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr:not(.total-row) > td.col-verde,
+::ng-deep .p-datatable-tbody > tr:not(.total-row) > td.col-verde {
+  color: #10B981 !important;
+}
+
+/* Colores en filas totales */
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr.total-row > td.col-azul-celeste,
+::ng-deep .p-datatable-tbody > tr.total-row > td.col-azul-celeste {
+  color: #1f8ab4 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr.total-row > td.col-cafe,
+::ng-deep .p-datatable-tbody > tr.total-row > td.col-cafe {
+  color: #916d40 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr.total-row > td.col-azul-oscuro,
+::ng-deep .p-datatable-tbody > tr.total-row > td.col-azul-oscuro {
+  color: #1E3A8A !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr.total-row > td.col-rojo,
+::ng-deep .p-datatable-tbody > tr.total-row > td.col-rojo {
+  color: #DC2626 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr.total-row > td.col-violeta,
+::ng-deep .p-datatable-tbody > tr.total-row > td.col-violeta {
+  color: #8B5CF6 !important;
+}
+
+::ng-deep .p-datatable-scrollable-body .p-datatable-tbody > tr.total-row > td.col-verde,
+::ng-deep .p-datatable-tbody > tr.total-row > td.col-verde {
+  color: #10B981 !important;
+}
+
+hr {
+  margin: 0;
+  margin-bottom: 10px;
+}

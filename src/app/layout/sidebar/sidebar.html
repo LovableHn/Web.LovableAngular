@@ -1,0 +1,17 @@
+<div class="sidebar-container">
+  <div class="sidebar-header">
+    <h2 class="company-name">Lovable</h2>
+  </div>
+
+  <nav class="sidebar-nav">
+    <p-button 
+      label="Pantalla Principal" 
+      icon="pi pi-home" 
+      [text]="true"
+      (onClick)="navigateToHome()">
+    </p-button>
+
+    <p-panelmenu [model]="menuItems()"></p-panelmenu>
+  </nav>
+</div>
+

@@ -1,0 +1,14 @@
+<div class="layout-container">
+  <aside class="sidebar-drawer"  [class.sidebar-open]="drawerOpened()" [class.sidebar-closed]="!drawerOpened()">
+    <app-sidebar></app-sidebar>
+  </aside>
+  <main class="main-content">
+    <header>
+      <app-navbar (toggleSidebar)="toggleDrawer()"></app-navbar>
+    </header>
+    <div class="content-wrapper">
+      <router-outlet/>
+    </div>
+  </main>
+</div>
+

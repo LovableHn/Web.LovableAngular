@@ -1,0 +1,72 @@
+
+  
+.planeacion-layout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 1rem;
+  height: 100%;
+  min-height: calc(100vh - 200px);
+}
+
+/* Parte 1: Menú a la izquierda */
+.menu-lateral {
+  grid-column: 1;
+  grid-row: 1 / -1;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  z-index: 10;
+}
+
+/* Parte 2: Header con datos de planeación */
+.header-planeacion {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.datos-planeacion {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+
+.panel-compacto {
+  flex: 1;
+  min-width: 0;
+}
+
+.panel-compacto ::ng-deep .p-panel {
+  margin-bottom: 0;
+}
+
+.panel-compacto ::ng-deep .p-panel-content {
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.campo-dato {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+}
+
+.campo-dato strong {
+  margin-right: 0.25rem;
+}
+
+/* Parte 3: Contenido principal */
+.contenido-principal {
+  grid-column: 2;
+  grid-row: 2;
+  overflow: auto;
+  width: 100%;
+  height: 100%;
+}
+

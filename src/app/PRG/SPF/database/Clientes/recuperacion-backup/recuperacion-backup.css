@@ -1,0 +1,35 @@
+/* Cards de CODCLI */
+.codcli-card {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.9rem;
+  border: 2px solid var(--p-surface-border);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background: var(--p-surface-card);
+  color: var(--p-text-color);
+  transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
+  user-select: none;
+  font-size: 0.875rem;
+}
+
+.codcli-card:hover {
+  border-color: var(--p-primary-color);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--p-primary-color) 15%, transparent);
+}
+
+.codcli-card.active {
+  border-color: var(--p-primary-color);
+  background: color-mix(in srgb, var(--p-primary-color) 10%, var(--p-surface-card));
+  color: var(--p-primary-color);
+}
+
+.codcli-card.procesado {
+  border-color: #198754;
+  background: color-mix(in srgb, #198754 8%, var(--p-surface-card));
+  color: #198754;
+}
+
+:host ::ng-deep .w-100 {
+  width: 100%;
+}

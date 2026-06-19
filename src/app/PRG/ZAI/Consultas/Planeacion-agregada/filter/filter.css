@@ -1,0 +1,13 @@
+.select-button-size {
+    width: 100px;
+}
+
+.select-button-label{
+    font-size: 15px;
+}
+
+.col-5th {
+    width: 20%;
+    flex: 0 0 20%;
+    max-width: 20%;
+}

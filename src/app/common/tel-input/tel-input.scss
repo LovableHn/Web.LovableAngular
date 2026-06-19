@@ -1,0 +1,19 @@
+
+
+:host ::ng-deep .country-dropdown {
+    width: 120px;
+    border: 0
+}
+
+:host ::ng-deep .inputgroup-addon {
+    padding: 0
+}
+
+:host ::ng-deep .country-dropdown .p-dropdown-label {
+    display: flex;
+    align-items: center;
+}
+
+p-inputmask ::ng-deep input {
+    padding: 10px;
+}

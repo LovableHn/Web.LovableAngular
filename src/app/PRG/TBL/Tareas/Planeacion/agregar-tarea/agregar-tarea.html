@@ -1,0 +1,78 @@
+<p-dialog 
+  [header]="modalTitle()"
+  [modal]="true"
+  [visible]="isVisible()" 
+  (visibleChange)="updateVisible($event)"
+  [draggable]="false"
+  [resizable]="false">
+    
+    <form [formGroup]="formTarea" >
+        <div  class="row g-2 mt-3">
+            <div  class="col-6">
+                <p-floatLabel>
+                    <input pInputText fluid type="text" id="nombreTarea" placeholder="Nombre" formControlName="nombreTarea" [invalid]="formTarea.get('nombreTarea')?.invalid && formTarea.get('nombreTarea')?.touched" />
+                    <label for="nombreTarea">Nombre</label>
+                </p-floatLabel>
+                @if (formTarea.get('nombreTarea')?.invalid && formTarea.get('nombreTarea')?.touched) {
+                    <p-message severity="error" size="small" variant="simple">El nombre es requerido.</p-message>
+                }   
+            </div>
+            <div  class="col-6">
+                <p-floatLabel>
+                    <p-select appendTo="body" fluid [options]="prioridades()" id="prioridad" formControlName="prioridad" [invalid]="formTarea.get('prioridad')?.invalid && formTarea.get('prioridad')?.touched" />
+                    <label for="prioridad">Prioridad</label>
+            </p-floatLabel>
+                @if (formTarea.get('prioridad')?.invalid && formTarea.get('prioridad')?.touched) {
+                    <p-message severity="error" size="small" variant="simple">La prioridad es requerida.</p-message>
+                }
+            
+            </div>
+            <div class="col-12 pt-3 pb-1">
+                <p-floatLabel>
+                    <textarea pTextarea  fluid type="text" id="descripcion" rows="3" cols="30"  placeholder="Descripcion" formControlName="descripcion"  [invalid]="formTarea.get('descripcion')?.invalid && formTarea.get('descripcion')?.touched" ></textarea>
+                    <label for="descripcion">Descripcion</label>
+                </p-floatLabel>
+                @if (formTarea.get('descripcion')?.invalid && formTarea.get('descripcion')?.touched) {
+                    <p-message severity="error" size="small" variant="simple">La descripcion es requerida.</p-message>
+                }
+            </div>
+            <div  class="col-6 pt-2 pb-1">
+                <p-floatLabel>
+                    <p-datePicker appendTo="body" fluid id="fechaInicio" placeholder="Fecha Inicio" formControlName="fechaInicio" [invalid]="formTarea.get('fechaInicio')?.invalid && formTarea.get('fechaInicio')?.touched" />
+                    <label for="fechaInicio">Fecha Inicio</label>
+                </p-floatLabel>
+                @if (formTarea.get('fechaInicio')?.invalid && formTarea.get('fechaInicio')?.touched) {
+                    <p-message severity="error" size="small" variant="simple">La fecha inicio es requerida.</p-message>
+                }
+            </div>
+            <div  class="col-6 pt-2 pb-1">
+                <p-floatLabel>
+                    <p-datePicker appendTo="body" fluid id="fechaFinEstimada" placeholder="Fecha Fin Estimada" formControlName="fechaFinEstimada" [invalid]="formTarea.get('fechaFinEstimada')?.invalid && formTarea.get('fechaFinEstimada')?.touched" />
+                    <label for="fechaFinEstimada">Fecha Fin Estimada</label>
+                </p-floatLabel>
+                @if (formTarea.get('fechaFinEstimada')?.invalid && formTarea.get('fechaFinEstimada')?.touched) {
+                    <p-message severity="error" size="small" variant="simple">La fecha fin estimada es requerida.</p-message>
+                }
+            </div>
+            <div  class="col-4" style="padding: 2.2rem 0.5rem 0 1rem">
+                    <p-slider formControlName="porcentajeCompletado" id="porcentajeCompletado" (onChange)="onPorcentajeChange($event)" />
+
+                @if (formTarea.get('porcentajeCompletado')?.invalid && formTarea.get('porcentajeCompletado')?.touched) {
+                    <div class="mt-3">
+                        <p-message severity="error" size="small" variant="simple">El porcentaje completado es requerido.</p-message>
+                    </div>
+                }
+            </div>
+            <div  class="col-2 pt-3">
+                <p-floatLabel>
+                    <input type="text" fluid pInputText formControlName="porcentajeCompletado" id="porcentajeCompletado" (input)="onPorcentajeChange($event)"/>
+                    <label for="porcentajeCompletado">Porcentaje Completado</label>
+                </p-floatLabel>
+            </div>  
+        </div>
+    </form>
+    <ng-template #footer>
+      <p-button label="Cancelar" [text]="true" severity="danger" (click)="handleHide()" />
+      <p-button label="Guardar" [outlined]="true" severity="secondary" (click)="crearTarea()" />
+  </ng-template>
+</p-dialog>

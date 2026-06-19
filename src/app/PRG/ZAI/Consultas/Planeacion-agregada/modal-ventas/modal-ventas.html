@@ -1,0 +1,252 @@
+@if (mode() === 'modal') {
+<p-dialog header="Detalles de venta" [visible]="isVisible()" (visibleChange)="updateVisible($event)" [modal]="true"
+    [maximizable]="true" [style]="{width: '95%', height: '100%'}" [draggable]="false" [resizable]="false">
+
+    <div class="row sticky-header">
+        <div class="col-2">
+            <input pInputText [(ngModel)]="estiloLocal" [disabled]="true" (ngModelChange)="onEstiloChange()" type="text"
+                pSize="large" fluid placeholder="Estilo" />
+
+            <app-companias class="ms-2" [(valueInput)]="companiaSeleccionadaLocal"
+                [valueInput]="companiaSeleccionadaLocal()" (compania)="onCompaniaSeleccionada($event)"></app-companias>
+        </div>
+        <div class="col-10">
+            <p-table [value]="dataSourceResumen()" [rows]="10" [rowsPerPageOptions]="[5, 10, 20, 50]"
+                [scrollable]="true" size="small" stripedRows scrollHeight="190px">
+                <ng-template pTemplate="header">
+                    <tr>
+                        <th>Año</th>
+                        <th>Docena Ingresada</th>
+                        <th>Docena Vendida</th>
+                        <th>Docena Perdida Venta</th>
+                    </tr>
+                </ng-template>
+                <ng-template pTemplate="body" let-element>
+                    <tr>
+                        <td>{{element.ANO}}</td>
+                        <td>{{element.INGRE | formatNumberTable}}</td>
+                        <td>{{element.VENDI | formatNumberTable}}</td>
+                        <td>{{element.PERDI | formatNumberTable}}</td>
+                    </tr>
+                </ng-template>
+            </p-table>
+        </div>
+    </div>
+    <hr>
+    <p-table #dtd [value]="dataSourceDetalles()" [paginator]="true" [rows]="10" [rowsPerPageOptions]="[5, 10, 20, 50]"
+        [scrollable]="true" stripedRows scrollHeight="425px">
+        <ng-template pTemplate="header">
+            <tr>
+                <th>Marca</th>
+                <th>Estilo</th>
+                <th>Color</th>
+                <th>Talla</th>
+                <th>T/INV</th>
+                @if (companiaSeleccionadaLocal().value == '4') {
+                <th class="col-azul-celeste">DOC.VEN. AÑO/ACT</th>
+                <th class="col-azul-celeste">PROM. MES AÑO/ACT</th>
+                <th>#MESES AÑO/ACT</th>
+                <th class="col-azul-oscuro">PERDIDA. VTAS AÑO/ACT</th>
+                <th class="col-rojo">PROM.PERDIDA VTAS AÑO/ACT</th>
+                <th class="col-violeta">APARTADO VEND AÑO/ACT</th>
+                <th class="col-verde">INVENTARIO DISPONIBLE AÑO/ACT</th>
+                }
+                <th class="col-cafe">ENERO</th>
+                <th class="col-cafe">FEBRERO</th>
+                <th class="col-cafe">MARZO</th>
+                <th class="col-cafe">ABRIL</th>
+                <th class="col-cafe">MAYO</th>
+                <th class="col-cafe">JUNIO</th>
+                <th class="col-cafe">JULIO</th>
+                <th class="col-cafe">AGOSTO</th>
+                <th class="col-cafe">SEPTIEMBRE</th>
+                <th class="col-cafe">OCTUBRE</th>
+                <th class="col-cafe">NOVIEMBRE</th>
+                <th class="col-cafe">DICIEMBRE</th>
+                <th class="col-rojo">P. VTAS. ENERO</th>
+                <th class="col-rojo">P. VTAS. FEBRERO</th>
+                <th class="col-rojo">P. VTAS. MARZO</th>
+                <th class="col-rojo">P. VTAS. ABRIL</th>
+                <th class="col-rojo">P. VTAS. MAYO</th>
+                <th class="col-rojo">P. VTAS. JUNIO</th>
+                <th class="col-rojo">P. VTAS. JULIO</th>
+                <th class="col-rojo">P. VTAS. AGOSTO</th>
+                <th class="col-rojo">P. VTAS. SEPTIEMBRE</th>
+                <th class="col-rojo">P. VTAS. OCTUBRE</th>
+                <th class="col-rojo">P. VTAS. NOVIEMBRE</th>
+                <th class="col-rojo">P. VTAS. DICIEMBRE</th>
+            </tr>
+        </ng-template>
+        <ng-template pTemplate="body" let-element>
+            <tr [class.total-row]="isTotalRow(element)">
+                <td>{{element.MARCA}}</td>
+                <td>{{element.ESTILO}}</td>
+                <td>{{element.COLOR}}</td>
+                <td>{{element.TALLA | formatNumberTable}}</td>
+                <td>{{element.TIPINV}}</td>
+                @if (companiaSeleccionadaLocal().value == '4') {
+                <td class="col-azul-celeste">{{element.UNIVAA | formatNumberTable}}</td>
+                <td class="col-azul-celeste">{{element.UPRMAC | formatNumberTable}}</td>
+                <td>{{element.NUMMES | formatNumberTable}}</td>
+                <td class="col-azul-oscuro">{{element.UVENRE | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.UVNRPR | formatNumberTable}}</td>
+                <td class="col-violeta">{{element.INVAPA | formatNumberTable}}</td>
+                <td class="col-verde">{{element.INVPTE | formatNumberTable}}</td>
+                }
+                <td class="col-cafe">{{element.V1 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V2 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V3 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V4 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V5 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V6 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V7 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V8 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V9 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V10 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V11 | formatNumberTable}}</td>
+                <td class="col-cafe">{{element.V12 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV1 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV2 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV3 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV4 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV5 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV6 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV7 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV8 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV9 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV10 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV11 | formatNumberTable}}</td>
+                <td class="col-rojo">{{element.PV12 | formatNumberTable}}</td>
+            </tr>
+        </ng-template>
+    </p-table>
+</p-dialog>
+}
+
+@if (mode() === 'page') {
+<div class="row mb-3">
+    <div class="col-12 mb-2">
+        <p-button label="Volver" (onClick)="volver()"></p-button>
+    </div>
+
+    <div class="col-2 ">
+        <input pInputText [(ngModel)]="estiloLocal" [disabled]="false" (ngModelChange)="onEstiloChange()" type="text"
+            pSize="large" fluid placeholder="Estilo" />
+
+        <app-companias class="ms-2 mt-2" [(valueInput)]="companiaSeleccionadaLocal"
+            [valueInput]="companiaSeleccionadaLocal()" (compania)="onCompaniaSeleccionada($event)"></app-companias>
+    </div>
+    <div class="col-10">
+        <p-table [value]="dataSourceResumen()" [rows]="10" [rowsPerPageOptions]="[5, 10, 20, 50]" [scrollable]="true"
+            size="small" stripedRows scrollHeight="190px">
+            <ng-template pTemplate="header">
+                <tr>
+                    <th>Año</th>
+                    <th>Docena Ingresada</th>
+                    <th>Docena Vendida</th>
+                    <th>Docena Perdida Venta</th>
+                </tr>
+            </ng-template>
+            <ng-template pTemplate="body" let-element>
+                <tr>
+                    <td>{{element.ANO}}</td>
+                    <td>{{element.INGRE | formatNumberTable}}</td>
+                    <td>{{element.VENDI | formatNumberTable}}</td>
+                    <td>{{element.PERDI | formatNumberTable}}</td>
+                </tr>
+            </ng-template>
+        </p-table>
+    </div>
+</div>
+<hr>
+<div class="row">
+    <div class="col-12">
+        <p-table #dtd [value]="dataSourceDetalles()" [scrollable]="true" stripedRows scrollHeight="560px">
+            <ng-template pTemplate="header">
+                <tr>
+                    <th>Marca</th>
+                    <th>Estilo</th>
+                    <th>Color</th>
+                    <th>Talla</th>
+                    <th>T/INV</th>
+                    @if (companiaSeleccionadaLocal().value !== '4') {
+                    <th class="col-azul-celeste">DOC.VEN. AÑO/ACT</th>
+                    <th class="col-azul-celeste">PROM. MES AÑO/ACT</th>
+                    <th>#MESES AÑO/ACT</th>
+                    <th class="col-azul-oscuro">PERDIDA. VTAS AÑO/ACT</th>
+                    <th class="col-rojo">PROM.PERDIDA VTAS AÑO/ACT</th>
+                    <th class="col-violeta">APARTADO VEND AÑO/ACT</th>
+                    <th class="col-verde">INVENTARIO DISPONIBLE AÑO/ACT</th>
+                    }
+                    <th class="col-cafe">ENERO</th>
+                    <th class="col-cafe">FEBRERO</th>
+                    <th class="col-cafe">MARZO</th>
+                    <th class="col-cafe">ABRIL</th>
+                    <th class="col-cafe">MAYO</th>
+                    <th class="col-cafe">JUNIO</th>
+                    <th class="col-cafe">JULIO</th>
+                    <th class="col-cafe">AGOSTO</th>
+                    <th class="col-cafe">SEPTIEMBRE</th>
+                    <th class="col-cafe">OCTUBRE</th>
+                    <th class="col-cafe">NOVIEMBRE</th>
+                    <th class="col-cafe">DICIEMBRE</th>
+                    <th class="col-rojo">P. VTAS. ENERO</th>
+                    <th class="col-rojo">P. VTAS. FEBRERO</th>
+                    <th class="col-rojo">P. VTAS. MARZO</th>
+                    <th class="col-rojo">P. VTAS. ABRIL</th>
+                    <th class="col-rojo">P. VTAS. MAYO</th>
+                    <th class="col-rojo">P. VTAS. JUNIO</th>
+                    <th class="col-rojo">P. VTAS. JULIO</th>
+                    <th class="col-rojo">P. VTAS. AGOSTO</th>
+                    <th class="col-rojo">P. VTAS. SEPTIEMBRE</th>
+                    <th class="col-rojo">P. VTAS. OCTUBRE</th>
+                    <th class="col-rojo">P. VTAS. NOVIEMBRE</th>
+                    <th class="col-rojo">P. VTAS. DICIEMBRE</th>
+                </tr>
+            </ng-template>
+            <ng-template pTemplate="body" let-element>
+                <tr [class.total-row]="isTotalRow(element)">
+                    <td>{{element.MARCA}}</td>
+                    <td>{{element.ESTILO}}</td>
+                    <td>{{element.COLOR}}</td>
+                    <td>{{element.TALLA}}</td>
+                    <td>{{element.TIPINV}}</td>
+                    @if (companiaSeleccionadaLocal().value !== '4') {
+                    <td class="col-azul-celeste">{{element.UNIVAA | formatNumberTable}}</td>
+                    <td class="col-azul-celeste">{{element.UPRMAC | formatNumberTable}}</td>
+                    <td>{{element.NUMMES | formatNumberTable}}</td>
+                    <td class="col-azul-oscuro">{{element.UVENRE | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.UVNRPR | formatNumberTable}}</td>
+                    <td class="col-violeta">{{element.INVAPA | formatNumberTable}}</td>
+                    <td class="col-verde">{{element.INVPTE | formatNumberTable}}</td>
+                    }
+                    <td class="col-cafe">{{element.V1 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V2 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V3 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V4 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V5 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V6 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V7 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V8 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V9 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V10 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V11 | formatNumberTable}}</td>
+                    <td class="col-cafe">{{element.V12 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV1 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV2 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV3 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV4 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV5 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV6 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV7 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV8 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV9 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV10 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV11 | formatNumberTable}}</td>
+                    <td class="col-rojo">{{element.PV12 | formatNumberTable}}</td>
+                </tr>
+            </ng-template>
+        </p-table>
+    </div>
+</div>
+}

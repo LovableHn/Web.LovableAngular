@@ -1,0 +1,126 @@
+<p-toast />
+<p-confirmDialog [style]="{ maxWidth: '480px' }">
+    <ng-template #message let-message>
+        <span [innerHTML]="message.message"></span>
+    </ng-template>
+</p-confirmDialog>
+
+<p-dialog #recup header="Recuperación de Backup de Clientes" [visible]="isVisible()"
+    (visibleChange)="updateVisible($event)" [modal]="true" [maximizable]="true" [draggable]="false" [resizable]="false"
+    [style]="{ width: '95vw', maxWidth: '1100px' }">
+
+    <div class="row g-3 align-items-end mb-3 mt-1">
+        <div class="col-12 col-md-9">
+            <label for="codcliUnico" class="form-label fw-semibold">Código de Cliente Único</label>
+            <input type="text" id="codcliUnico" class="form-control" [ngModel]="codcliUnico()"
+                (ngModelChange)="codcliUnico.set($event)" placeholder="Ej: 48946"
+                (keydown.enter)="$event.preventDefault(); buscarUnico()" autofocus />
+        </div>
+        <div class="col-12 col-md-3 d-flex align-items-end" style="margin-bottom: 6px;">
+            <p-button label="Buscar" icon="pi pi-search" (onClick)="buscarUnico()" [loading]="loading()" severity="info"
+                styleClass="w-100" />
+        </div>
+    </div>
+
+    @if (gruposAgrupados().length > 0) {
+    <hr class="mt-0 mb-3">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h5 class="m-0">Resultados de la Búsqueda</h5>
+        <div class="d-flex align-items-center gap-2">
+            <span class="fw-semibold text-muted">Agrupar por:</span>
+            <p-selectButton [options]="[{label: 'Email', value: 'email'}, {label: 'Código', value: 'codcli'}]"
+                [ngModel]="agrupacionModo()" (ngModelChange)="setAgrupacionModo($event)" optionLabel="label"
+                optionValue="value" size="small">
+            </p-selectButton>
+        </div>
+    </div>
+
+    <div class="table-container" style="max-height: 480px; overflow-y: auto;">
+        @for (grupo of gruposAgrupados(); track grupo.llave) {
+        <div class="card mb-3 shadow-sm border-0">
+            <div class="card-header bg-light py-2">
+                <span class="fw-bold text-primary">
+                    @if (agrupacionModo() === 'email') {
+                    <i class="pi pi-envelope me-1"></i> {{ grupo.llave }}
+                    } @else {
+                    <i class="pi pi-user me-1"></i> {{ grupo.llave }}
+                    }
+                </span>
+            </div>
+            <div class="card-body p-0">
+                <p-table [value]="grupo.registros" size="small" stripedRows styleClass="p-datatable-sm">
+                    <ng-template #header>
+                        <tr>
+                            <th style="width: 4rem" class="text-center">Actualizar</th>
+                            <th style="width: 4rem" class="text-center">Usar Backup</th>
+                            <th>Tabla</th>
+                            <th>Sitio Web</th>
+                            <th>Cod. Cliente</th>
+                            <th>Nombre</th>
+                            <th>Teléfono</th>
+                            <th>Dirección</th>
+                        </tr>
+                    </ng-template>
+                    <ng-template #body let-element>
+                        <tr [class.bg-warning-subtle]="produccionSeleccionado() === element"
+                            [class.bg-info-subtle]="respaldoSeleccionado() === element">
+                            <td class="text-center">
+                                @if (element.TABLA === 'produccion') {
+                                <div class="form-check d-flex justify-content-center m-0">
+                                    <input class="form-check-input" type="radio" name="prodSel"
+                                        [checked]="produccionSeleccionado() === element"
+                                        (change)="setProduccion(element)" style="cursor: pointer;">
+                                </div>
+                                }
+                            </td>
+                            <td class="text-center">
+                                @if (element.TABLA === 'respaldo') {
+                                <div class="form-check d-flex justify-content-center m-0">
+                                    <input class="form-check-input" type="radio" name="respSel"
+                                        [checked]="respaldoSeleccionado() === element" (change)="setRespaldo(element)"
+                                        style="cursor: pointer;">
+                                </div>
+                                }
+                            </td>
+                            <td>
+                                <span class="badge"
+                                    [ngClass]="element.TABLA === 'produccion' ? 'bg-danger' : 'bg-success'">
+                                    {{ element.TABLA }}
+                                </span>
+                            </td>
+                            <td>{{ element.SITWEB?.trim() }}</td>
+                            <td class="fw-bold">{{ element.CODCLI }}</td>
+                            <td>{{ element.NOMBRE?.trim() }}</td>
+                            <td>{{ element.TELEFONO?.trim() }}</td>
+                            <td>{{ element.DIRECCION?.trim() }}</td>
+                        </tr>
+                    </ng-template>
+                </p-table>
+            </div>
+        </div>
+        }
+    </div>
+
+    <div class="card bg-light border-0 mt-3 p-3">
+        <div class="row align-items-center g-3">
+            <div class="col-12 col-md-8">
+                <div class="d-flex align-items-center mb-1">
+                    <label class="form-label fw-bold m-0 me-2">Re insertar cliente de produccion:</label>
+                    <p-toggleswitch inputId="crearNuevoToggle" [ngModel]="crearNuevo()"
+                        (ngModelChange)="crearNuevo.set($event)"></p-toggleswitch>
+                    <span class="ms-2 fw-semibold" [class.text-success]="crearNuevo()"
+                        [class.text-danger]="!crearNuevo()">
+                        {{ crearNuevo() ? 'Sí' : 'No' }}
+                    </span>
+                </div>
+            </div>
+            <div class="col-12 col-md-4 text-md-end">
+                <p-button label="Actualizar Cliente" icon="pi pi-check-circle" (onClick)="confirmarActualizacion()"
+                    [disabled]="recovering() || !produccionSeleccionado() || !respaldoSeleccionado()" severity="warn"
+                    styleClass="w-100" />
+            </div>
+        </div>
+    </div>
+    }
+
+</p-dialog>

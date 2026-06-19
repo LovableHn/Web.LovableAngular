@@ -1,0 +1,29 @@
+<p-inputgroup styleClass="inputgroup">
+    <p-inputgroup-addon styleClass="inputgroup-addon">
+        <p-select [options]="countries()" [ngModel]="selectedCountry()" (onChange)="onCountryChange($event)"
+            [filter]="true" filterBy="nameES,nameEN,phoneCode" [disabled]="disabled()" appendTo="body"
+            styleClass="country-dropdown" [virtualScroll]="true" [virtualScrollItemSize]="38"
+            [virtualScrollOptions]="{ numToleratedItems: 10 }">
+
+            <ng-template pTemplate="selectedItem" let-country>
+                @if (country) {
+                <div class="flex items-center gap-2">
+                    <span class="fi fi-{{country.iso2.toLowerCase()}}"></span>
+                    <span>+{{country.phoneCode.replace(' ', '')}}</span>
+                </div>
+                }
+            </ng-template>
+
+            <ng-template pTemplate="item" let-country>
+                <div class="flex items-center gap-2">
+                    <span class="fi fi-{{country.iso2.toLowerCase()}}"></span>
+                    <span class="truncate">{{country.nameES}}</span>
+                    <span class="text-gray-500 text-sm ml-auto">+{{country.phoneCode.replace(' ', '')}}</span>
+                </div>
+            </ng-template>
+        </p-select>
+    </p-inputgroup-addon>
+    <p-inputmask type="tel" [mask]="currentMask()!" [ngModel]="phoneNumber()"
+        (ngModelChange)="onPhoneChangeValue($event)" (onBlur)="onBlur()" [disabled]="disabled()" [unmask]="true"
+        placeholder="{{currentMask()}}" />
+</p-inputgroup>

@@ -1,0 +1,134 @@
+<div class="planeacion-container">
+    <p-card>
+        <ng-template #header>
+            <p-breadcrumb [model]="breadcrumbItems()" [style]="{'padding': '10px'}"></p-breadcrumb>
+        </ng-template>
+
+        <div class="planeacion-layout">
+            <!-- Parte 1: Menú a la izquierda -->
+            <div class="menu-lateral">
+                <p-button styleClass="mb-2" fluid label="Agregar Planeacion"
+                    (onClick)="modalAgregarPlaneacionShow()"></p-button>
+                <p-menu [model]="menuPlaneaciones()"></p-menu>
+            </div>
+
+
+
+            <!-- Parte 2: Header con datos de planeación -->
+            <div class="header-planeacion">
+                <div class="d-flex mb-2">
+
+                    <h3 style="margin: 0;   ">{{ planeacionSeleccionada()?.nombre }}</h3>
+                    <p-button icon="pi pi-pencil" [text]="true" severity="secondary" s
+                        (onClick)="modalEditarPlaneacionShow(planeacionSeleccionada()!)"
+                        [disabled]="!planeacionSeleccionada()?.proyectoId">
+                    </p-button>
+                    <div class="ms-auto">0
+                        <app-finalizar [tipo]="'planeacion'" [id]="planeacionSeleccionada()?.proyectoId!" />
+                    </div>
+                </div>
+
+                <div class="datos-planeacion">
+
+                    <p-panel class="panel-compacto" [showHeader]="false">
+                        <span class="campo-dato"><strong>Nombre:</strong> {{ planeacionSeleccionada()?.nombre }}</span>
+                        <span class="campo-dato"><strong>Desc:</strong> {{ planeacionSeleccionada()?.descripcion
+                            }}</span>
+                        <span class="campo-dato"><strong>Prioridad:</strong> {{ planeacionSeleccionada()?.prioridad
+                            }}</span>
+                        <span class="campo-dato"><strong>Usuario:</strong> {{ planeacionSeleccionada()?.usuarioGrabacion
+                            }}</span>
+                        <span class="campo-dato"><strong>Fecha:</strong> {{ planeacionSeleccionada()?.fechaGrabacion
+                            }}</span>
+                        <span class="campo-dato"><strong>Hora:</strong> {{ planeacionSeleccionada()?.horaGrabacion
+                            }}</span>
+                        <span class="campo-dato"><strong>Estado:</strong> {{ planeacionSeleccionada()?.estado }}</span>
+                    </p-panel>
+                    <p-panel class="panel-compacto" [showHeader]="false">
+                        <span class="campo-dato"><strong>Inicio:</strong> {{ planeacionSeleccionada()?.fechaInicio
+                            }}</span>
+                        <span class="campo-dato"><strong>Fin Estimada:</strong> {{
+                            planeacionSeleccionada()?.fechaFinEstimada }}</span>
+                        <span class="campo-dato"><strong>Fin:</strong> {{ planeacionSeleccionada()?.fechaFin }}</span>
+                    </p-panel>
+                    <p-panel class="panel-compacto" [showHeader]="false">
+                        <span class="campo-dato"><strong>Asignado:</strong> {{ planeacionSeleccionada()?.usuarioAsignado
+                            }}</span>
+                    </p-panel>
+                </div>
+            </div>
+
+            <!-- Parte 3: Contenido principal (tabla de tareas) -->
+            <div class="contenido-principal">
+                <p-panel [showHeader]="false">
+                    <p-toolbar>
+                        <ng-template #start>
+                            <p-button [label]="botonTareaLabel()" [icon]="botonTareaIcon()" class="me-2"
+                                (onClick)="modalAgregarTareaShow()" />
+                            <app-finalizar [tipo]="'tarea'" [id]="tareaSeleccionada()?.tareaId!" />
+
+                        </ng-template>
+                    </p-toolbar>
+                    <p-table [value]="tareas()" [scrollable]="true" [scrollHeight]="'500px'" selectionMode="single"
+                        (onRowSelect)="onRowSelect()" (onRowUnselect)="onRowSelect()" [(selection)]="tareaSeleccionada"
+                        metaKeySelection="false" dataKey="tareaId" styleClass="mt-3">
+                        <ng-template pTemplate="header">
+                            <tr>
+                                <th>ID</th>
+                                <th>Nombre</th>
+                                <th>Descripcion</th>
+                                <th>Prioridad</th>
+                                <th>Fecha inicio</th>
+                                <th>Fecha fin estimada</th>
+                                <th>Porcentaje completado</th>
+                                <th>Estado</th>
+                            </tr>
+                        </ng-template>
+                        <ng-template #body let-tarea>
+                            <tr [pSelectableRow]="tarea">
+                                <td>
+                                    {{ tarea.tareaId }}
+                                </td>
+                                <td>
+                                    {{ tarea.nombreTarea }}
+                                </td>
+                                <td>
+                                    {{ tarea.descripcion }}
+                                </td>
+                                <td>
+                                    {{ tarea.prioridad }}
+                                </td>
+                                <td>
+                                    {{ tarea.fechaInicio }}
+                                </td>
+                                <td>
+                                    @if (tarea.estado) {
+                                    {{ tarea.fechaFinEstimada }}
+                                    } @else {
+                                    {{ tarea.fechaFin }}
+                                    }
+                                </td>
+                                <td>
+                                    <p-metergroup [value]="tarea.porcentajeCompletado" [min]="0" [max]="100" />
+                                </td>
+                                <td>
+                                    <p-tag severity="success"
+                                        value="{{ tarea.estado ? 'Activo' : 'Terminada' }}"></p-tag>
+                                </td>
+                            </tr>
+                        </ng-template>
+                    </p-table>
+                </p-panel>
+            </div>
+        </div>
+    </p-card>
+</div>
+
+
+<app-agregar-planeacion [visible]="visibleAgregarPlaneacion()" [planeacion]="planeacionAEditar()"
+    (onSave)="cargarDatosPlaneacion()" (onHide)="modalAgregarPlaneacionHide()">
+</app-agregar-planeacion>
+
+<app-agregar-tarea [visible]="visibleAgregarTarea()" [tarea]="tareaAEditar()" [planeacion]="planeacionAEditar()"
+    (onSave)="onTareaSave()" (onHide)="modalAgregarTareaHide()">
+</app-agregar-tarea>

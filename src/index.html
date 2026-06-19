@@ -1,13 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" >
 <head>
   <meta charset="utf-8">
-  <title>LovableAngular</title>
-  <base href="/">
+  <title>Lovable</title>
+  <base href="./">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
-<body>
-  <app-root></app-root>
+<body >
+  <script src="/env.js"></script>
+  <app-root ></app-root>
 </body>
 </html>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script>
+  function captchaCallback(token) {
+    window.dispatchEvent(new CustomEvent('captcha', { detail: token }));
+  }
+</script>

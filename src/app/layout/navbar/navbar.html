@@ -1,0 +1,23 @@
+<p-toolbar>
+  <div class="p-toolbar-group-start">
+    <p-button 
+      icon="pi pi-bars" 
+      [text]="true" 
+      [rounded]="true"
+      (onClick)="toggleSidebar.emit()" 
+      aria-label="Toggle sidebar">
+    </p-button>
+    <span class="navbar-title">Lovable</span>
+  </div>
+  <div class="p-toolbar-group-end">
+    <p-button 
+      [icon]="themeIcon()" 
+      [text]="true" 
+      [rounded]="true"
+      (onClick)="toggleTheme()" 
+      [aria-label]="themeLabel()"
+      [title]="themeLabel()">
+    </p-button>
+  </div>
+</p-toolbar>
+

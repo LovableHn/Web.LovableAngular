@@ -1,0 +1,270 @@
+<p-card>
+  <ng-template #header>
+    <p-breadcrumb [model]="breadcrumbItems()" [style]="{'padding': '10px'}"></p-breadcrumb>
+</ng-template>
+<h4 >Planeacion Agregada, Operaciones/Ventas</h4>
+  <p-table 
+  #tableAnalis
+  [value]="dataSource()" 
+  [paginator]="true" 
+  [rows]="10" 
+  [rowsPerPageOptions]="[5, 10, 20, 50]" 
+  [scrollable]="true" 
+  stripedRows 
+  scrollHeight="550px">
+  <ng-template pTemplate="caption">
+    <div class="row align-items-end g-2">
+      
+      <div class="col-auto me-auto">
+        <p-multiselect display="chip" [options]="columnas" [(ngModel)]="columnasSeleccionadas" (onChange)="hideRows($event)" optionLabel="header" selectedItemsLabel="Ocultar / Mostrar columnas" [style]="{ 'min-width': '200px' }" placeholder="Ocultar / Mostrar columnas" />
+
+        <app-export-excel class="ms-2" [data]="dataExcel()"></app-export-excel>
+        
+      </div>
+
+      
+      <div class="col-auto">
+        <div class="d-inline-block me-1" style="bottom: 0.5rem;">
+          
+          <p-iconfield iconPosition="left" class="ml-auto">
+            <p-inputicon>
+              <i class="pi pi-search"></i>
+            </p-inputicon>
+            <input style="padding-top:10px" pInputText type="text" (input)="onSearch($event)" placeholder="Search keyword" />
+          </p-iconfield>
+        </div>
+        <div class="d-inline-block">
+          <app-filter (onFiltro)="setUltimoFiltro($event)"></app-filter>
+        </div>
+      </div>
+    </div>
+    <div class="row align-items-end g-2 mt-1">
+      <div class="col-auto">
+        <span>
+          <strong> 1.</strong> Presione doble clic sobre la fila para ver sus Ventas
+        </span>
+      </div>
+      
+      <div class="col-auto">
+        <span>
+          <strong> 2.</strong>Presione clic sobre el estilo para ver sus imágenes
+        </span>
+      </div>
+
+      <div class="col-auto">
+        <span>
+          <strong> 3.</strong> Presione clic sobre el apartado para ver sus detalles
+        </span>
+      </div>
+  </div>
+  </ng-template>
+  <ng-template pTemplate="header" let-columns>
+    <tr>
+      <th pFrozenColumn>MARCA</th>
+      <th pFrozenColumn>ESTILO</th>
+      <th pFrozenColumn>COLOR</th>
+      <th pFrozenColumn>TALLA</th>
+      <th pFrozenColumn>T/INV</th>
+      <th class="col-azul-celeste">DOC. VEN. AÑO/ACT</th>
+      <th>VAL. VEN. AÑO/ACT</th>
+      <th class="col-azul-celeste">PROM. MES</th>
+      <th># MESES</th>
+      <th class="col-cafe">UND VTAS. MES/ANT</th>
+      <th class="col-azul-oscuro">PERDIDA. VTAS</th>
+      <th class="col-rojo">PROM. PERDIDA VTAS</th>
+      <th class="col-violeta">APARTADO VENDEDOR</th>
+      <th class="col-violeta">APARTADO VENTA X CATALOGO</th>
+      <th class="col-verde">INVENTARIO DISPONIBLE</th>
+      <th class="col-violeta">INVENTARIO PROCESO</th>
+      <th class="col-violeta">INVENTARIO CORTADO</th>
+      <th class="col-amarillo">CORTE</th>
+      <th>MESES INV ANTES MTP</th>
+      <th class="col-amarillo">INV. MTP</th>
+      <th>MESES INV</th>
+      <th class="col-amarillo">PROGRAMA 1</th>
+      <th class="col-amarillo">PROGRAMA 2</th>
+      <th class="col-amarillo">PROGRAMA TOTAL</th>
+      <th class="col-verde">LEAD TIME</th>
+      <th class="col-azul-oscuro">MESES PRG 12M</th>
+      <th class="col-rojo">PROM.MEN. 12M</th>
+      <th># MESES 12M</th>
+      <th class="col-azul-oscuro">MESES INV. 6M</th>
+      <th class="col-rojo">PROM. MEN. 6M</th>
+      <th># MESES 6M</th>
+      <th class="col-azul-celeste">PROM X MES AÑO/ANT</th>
+      <th># MESES AÑO/ANT</th>
+      <th class="col-azul-celeste">DOC. VEND. AÑO/ANT.</th>
+      <th>VALOR VENDIDO AÑO/ANT</th>
+      <th>CODIGO CATÁLOGO</th>
+      <th>IMPORTADO</th>
+      <th>DOC. TOTALES</th>
+      <th>NUEVO INV.</th>
+      <th>NUEVO BALANCE</th>
+      <th>MAT. PRIMA EN ALMACEN</th>
+    </tr>
+  </ng-template>
+  <ng-template pTemplate="body" let-element let-columns="columns">
+    @if (isTotalRow(element)) {
+      <tr 
+        class="total-row"
+        [style.font-weight]="'bold'"
+        [style.cursor]="'default'">
+        <td pFrozenColumn>{{ element.MARCA }}</td>
+        <td pFrozenColumn></td>
+        <td pFrozenColumn [innerHTML]="element.COLOR"></td>
+        <td pFrozenColumn [innerHTML]="element.TALLA"></td>
+        <td pFrozenColumn>{{ element.TIPINV }}</td>
+        <td class="col-azul-celeste">{{ element.UNIVAA | formatNumberTable }}</td>
+        <td>{{ element.VALVAA | formatNumberTable }}</td>
+        <td class="col-azul-celeste">{{ element.UPRMAC | formatNumberTable }}</td>
+        <td>{{ element.NUMMES }}</td>
+        <td class="col-cafe">{{ element.UVENRE | formatNumberTable }}</td>
+        <td class="col-azul-oscuro">{{ element.UVNRPR | formatNumberTable }}</td>
+        <td class="col-rojo">{{ element.UVNRPR | formatNumberTable }}</td>
+        <td class="col-violeta">{{ element.INVAPA | formatNumberTable }}</td>
+        <td class="col-violeta">{{ element.APAVXC | formatNumberTable }}</td>
+        <td class="col-verde">{{ element.INVPTE | formatNumberTable }}</td>
+        <td class="col-violeta">{{ element.INVPRO | formatNumberTable }}</td>
+        <td class="col-violeta">{{ element.INVCOR | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPR1 | formatNumberTable }}</td>
+        <td>{{ element.MESINV | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVMTP | formatNumberTable }}</td>
+        <td>{{ element.MESINV | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPG1 | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPG2 | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPGR | formatNumberTable }}</td>
+        <td class="col-verde">{{ element.LEATIE }}</td>
+        <td class="col-azul-oscuro">{{ element.NECPRO | formatNumberTable }}</td>
+        <td class="col-rojo">{{ element.UPRM1A | formatNumberTable }}</td>
+        <td>{{ element.NUMME1 }}</td>
+        <td class="col-azul-oscuro">{{ element.MESIN6 | formatNumberTable }}</td>
+        <td class="col-rojo">{{ element.UPRM6A | formatNumberTable }}</td>
+        <td>{{ element.NUMME6 }}</td>
+        <td class="col-azul-celeste">{{ element.UPRMAV | formatNumberTable }}</td>
+        <td>{{ element.NUMMEV }}</td>
+        <td class="col-azul-celeste">{{ element.DOCANT | formatNumberTable }}</td>
+        <td>{{ element.VALANT | formatNumberTable }}</td>
+        <td>{{ element.CODCAT }}</td>
+        <td>{{ element.IMPORT }}</td>
+        <td>{{ (element.DOCVAL || element.DOZTOT) | formatNumberTable }}</td>
+        <td>{{ element.NUEINV | formatNumberTable }}</td>
+        <td>{{ element.BALANCE | formatNumberTable }}</td>
+        <td>{{ element.MATPRIMA | formatNumberTable }}</td>
+      </tr>
+    } @else {
+      <tr 
+        [style.font-weight]="'normal'"
+        (dblclick)="onRowDblClick(element)"
+        [style.cursor]="'pointer'">
+        <td pFrozenColumn>{{ element.MARCA }}</td>
+        <td pFrozenColumn>
+          @if (element.ESTILO && !isTotalRow(element)) {
+            <p-button 
+              [label]="element.ESTILO" 
+              [rounded]="true"
+              [text]="true"
+              [raised]="true"
+              [style]="{'padding': '0.25rem 0.5rem', 'font-size': '0.875rem'}"
+              (onClick)="onEstiloClick($event, element)"
+              pTooltip="Ver fotos de estilo"
+              tooltipPosition="top">
+            </p-button>
+          } @else {
+            {{ element.ESTILO || '' }}
+          }
+        </td  >
+        <td pFrozenColumn [innerHTML]="element.COLOR"></td>
+        <td pFrozenColumn [innerHTML]="element.TALLA"></td>
+        <td pFrozenColumn>{{ element.TIPINV }}</td>
+        <td class="col-azul-celeste">{{ element.UNIVAA | formatNumberTable }}</td>
+        <td>{{ element.VALVAA | formatNumberTable }}</td>
+        <td class="col-azul-celeste">{{ element.UPRMAC | formatNumberTable }}</td>
+        <td>{{ element.NUMMES }}</td>
+        <td class="col-cafe">{{ element.UVENRE | formatNumberTable }}</td>
+        <td class="col-azul-oscuro">{{ element.UVNRPR | formatNumberTable }}</td>
+        <td class="col-rojo">{{ element.UVNRPR | formatNumberTable }}</td>
+        <td class="col-violeta">
+          @if ((element.INVAPA | formatNumberTable) !== "") {
+          <p-button 
+          [label]="element.INVAPA | formatNumberTable"
+          [rounded]="true"
+          [text]="true"
+          [raised]="true"
+          [disabled]="!element.INVAPA || element.INVAPA === '0'"
+          [style]="{'padding': '0.25rem 0.5rem', 'font-size': '0.875rem', 'color': '#8B5CF6'}"
+          (onClick)="onApartadoVendedorClick($event, element)"
+          pTooltip="Ver apartado vendedor"
+          tooltipPosition="top">
+        </p-button>
+        } @else {
+          {{ element.INVAPA | formatNumberTable }}
+        }
+      </td>
+        <td class="col-violeta">
+          @if ((element.APAVXC | formatNumberTable) !== "") {
+          <p-button 
+            [label]="element.APAVXC | formatNumberTable"
+            [rounded]="true"
+            [text]="true"
+            [raised]="true"
+            [disabled]="!element.APAVXC || element.APAVXC === '0'"
+            [style]="{'padding': '0.25rem 0.5rem', 'font-size': '0.875rem', 'color': '#8B5CF6' }"
+            (onClick)="onApartadoCatalogoClick($event, element)"
+            pTooltip="Ver apartado venta x catálogo"
+            tooltipPosition="top">
+          </p-button>
+          } @else {
+            {{ element.APAVXC | formatNumberTable }}
+          }
+        </td>
+        <td class="col-verde">{{ element.INVPTE | formatNumberTable }}</td>
+        <td class="col-violeta">{{ element.INVPRO | formatNumberTable }}</td>
+        <td class="col-violeta">{{ element.INVCOR | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPR1 | formatNumberTable }}</td>
+        <td>{{ element.MESINV | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVMTP | formatNumberTable }}</td>
+        <td>{{ element.MESINV | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPG1 | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPG2 | formatNumberTable }}</td>
+        <td class="col-amarillo">{{ element.INVPGR | formatNumberTable }}</td>
+        <td class="col-verde">{{ element.LEATIE }}</td>
+        <td class="col-azul-oscuro">{{ element.NECPRO | formatNumberTable }}</td>
+        <td class="col-rojo">{{ element.UPRM1A | formatNumberTable }}</td>
+        <td>{{ element.NUMME1 }}</td>
+        <td class="col-azul-oscuro">{{ element.MESIN6 | formatNumberTable }}</td>
+        <td class="col-rojo">{{ element.UPRM6A | formatNumberTable }}</td>
+        <td>{{ element.NUMME6 }}</td>
+        <td class="col-azul-celeste">{{ element.UPRMAV | formatNumberTable }}</td>
+        <td>{{ element.NUMMEV }}</td>
+        <td class="col-azul-celeste">{{ element.DOCANT | formatNumberTable }}</td>
+        <td>{{ element.VALANT | formatNumberTable }}</td>
+        <td>{{ element.CODCAT }}</td>
+        <td>{{ element.IMPORT }}</td>
+        <td>{{ (element.DOCVAL || element.DOZTOT) | formatNumberTable }}</td>
+        <td>{{ element.NUEINV | formatNumberTable }}</td>
+        <td>{{ element.BALANCE | formatNumberTable }}</td>
+        <td>{{ element.MATPRIMA | formatNumberTable }}</td>
+      </tr>
+    }
+  </ng-template>
+</p-table>
+</p-card>
+
+<app-modal-image 
+  [visible]="modalImageVisible()" 
+  [datos]="modalImageData()"
+  (onHide)="onModalImageHide()">
+</app-modal-image>
+
+
+<app-modal-ventas 
+  [visible]="modalVentasVisible()" 
+  [datos]="modalVentasData()"
+  (onHide)="onModalVentasHide()">
+</app-modal-ventas>
+
+<app-modal-apartado 
+  [visible]="modalApartadoVisible()" 
+  [datos]="modalApartadoData()"
+  (onHide)="onModalApartadoHide()">
+</app-modal-apartado>

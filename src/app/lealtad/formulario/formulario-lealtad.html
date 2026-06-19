@@ -1,0 +1,85 @@
+<div class="container-lealtad p-3 md:p-6 flex items-center justify-center mx-auto">
+  <p-card styleClass="card-dark p-2 w-full">
+    <!-- Header -->
+    <ng-template #header>
+      <div class="text-center header-simple">
+        <div>
+          <img class="img-fluid" style="width: 20%" src="img/Lovable-MI-INITIMO-blanco.png" />
+        </div>
+        <h1>Programa de Lealtad</h1>
+        <h5>
+          El programa donde premiamos tu lealtad, ofreciéndote no solo descuentos permanentes, sino también beneficios
+          exclusivos
+          como promociones únicas y muchos regalos para ti
+        </h5>
+      </div>
+    </ng-template>
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+
+      <div class="row g-2 mt-3  gx-4">
+
+        <div class="col-12">
+          <label for="name">Nombre completo*</label>
+          <input pInputText formControlName="name" fluid pSize="large"
+            [invalid]="form.get('name')?.invalid && form.get('name')?.touched" />
+          @if (isInvalid('name')) {
+          <p-message severity="error" size="small" variant="simple">El nombre es requerido.</p-message>
+          }
+        </div>
+
+        <div class="col-lg-6 col-sm-12 col-md-12">
+          <label for="identification">Documento de identificacion (Sin guiones)*</label>
+          <input pInputText formControlName="identification" fluid pSize="large"
+            [invalid]="form.get('identification')?.invalid && form.get('identification')?.touched" />
+          @if (isInvalid('identification')) {
+          <p-message severity="error" size="small" variant="simple">El documento de identificación es
+            requerido.</p-message>
+          }
+        </div>
+
+        <div class="col-lg-6 col-sm-12 col-md-12">
+          <label for="birth_date">Fecha de nacimiento*</label>
+          <p-datepicker fluid formControlName="birth_date" dateFormat="dd/mm/yy" size="large"
+            [invalid]="form.get('birth_date')?.invalid && form.get('birth_date')?.touched" locale />
+          @if (isInvalid('birth_date')) {
+          <p-message severity="error" size="small" variant="simple">La fecha de nacimiento es requerida.</p-message>
+          }
+        </div>
+
+        <div class="col-lg-6 col-sm-12 col-md-12">
+          <label for="email">Correo electrónico</label>
+          <input pInputText type="email" formControlName="email" fluid pSize="large"
+            [invalid]="form.get('email')?.invalid && form.get('email')?.touched" />
+          @if (isInvalid('email')) {
+          <p-message severity="error" size="small" variant="simple">El correo electrónico es requerido.</p-message>
+
+          }
+        </div>
+
+        <div class="col-lg-6 col-sm-12 col-md-12">
+          <label for="phone" style="display: block;">Número de teléfono</label>
+          <app-tel-input formControlName="phone"></app-tel-input>
+          @if (isInvalid('phone')) {
+          <p-message severity="error" size="small" variant="simple">El número de teléfono es requerido.</p-message>
+          }
+        </div>
+        <div class="col-lg-6 col-sm-12 col-md-12">
+          <div class="g-recaptcha" data-sitekey="6Le8k3IsAAAAAJV1LRM-MSBKrblq4HrltUCtOJDC"
+            data-callback="captchaCallback">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Botón -->
+      <div class="text-center mt-4">
+        <button pButton type="submit" label="Registrarse" [disabled]="!compania || !captchaToken || form.invalid">
+        </button>
+
+        <button pButton (click)="comprobarFormulario()">Comprobar formulario</button>
+      </div>
+
+    </form>
+  </p-card>
+</div>

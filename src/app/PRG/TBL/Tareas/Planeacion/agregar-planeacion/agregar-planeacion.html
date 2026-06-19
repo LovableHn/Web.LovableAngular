@@ -1,0 +1,60 @@
+<p-dialog 
+  [header]="modalTitle()"
+  [modal]="true"
+  [visible]="isVisible()" 
+  (visibleChange)="updateVisible($event)"
+  [draggable]="false"
+  [resizable]="false">
+    
+  <form [formGroup]="formPlaneacion">
+    <div  class="row g-2 mt-1">
+      <div  class="col-6">
+      <input pInputText fluid type="text" id="nombrePlaneacion" placeholder="Nombre" formControlName="nombre" [invalid]="formPlaneacion.get('nombre')?.invalid && formPlaneacion.get('nombre')?.touched" />
+      @if (formPlaneacion.get('nombre')?.invalid && formPlaneacion.get('nombre')?.touched) {
+          <p-message severity="error" size="small" variant="simple">El nombre es requerido.</p-message>
+      }
+    </div>
+    <div class="col-6">
+      <input pInputText fluid type="text" id="descripcion"  placeholder="Descripcion" formControlName="descripcion" [invalid]="formPlaneacion.get('descripcion')?.invalid && formPlaneacion.get('descripcion')?.touched" />
+      @if (formPlaneacion.get('descripcion')?.invalid && formPlaneacion.get('descripcion')?.touched) {
+          <p-message severity="error" size="small" variant="simple">La descripcion es requerida.</p-message>
+      }
+    </div>
+    <div class="col-6">
+      <p-select appendTo="body" fluid [options]="prioridades()"  id="prioridad" placeholder="Prioridad" formControlName="prioridad" [invalid]="formPlaneacion.get('prioridad')?.invalid && formPlaneacion.get('prioridad')?.touched" />
+      @if (formPlaneacion.get('prioridad')?.invalid && formPlaneacion.get('prioridad')?.touched) {
+          <p-message severity="error" size="small" variant="simple">La prioridad es requerida.</p-message>
+      }
+    </div>
+    <div class="col-6">
+      <p-datePicker appendTo="body" fluid id="fechaInicio" placeholder="Fecha Inicio" formControlName="fechaInicio" [invalid]="formPlaneacion.get('fechaInicio')?.invalid && formPlaneacion.get('fechaInicio')?.touched" />
+      @if (formPlaneacion.get('fechaInicio')?.invalid && formPlaneacion.get('fechaInicio')?.touched) {
+          <p-message severity="error" size="small" variant="simple">La fecha inicio es requerida.</p-message>
+      }
+    </div>
+    <div class="col-6">
+      <p-datePicker appendTo="body" fluid id="fechaFinEstimada" placeholder="Fecha Fin Estimada" formControlName="fechaFinEstimada" [invalid]="formPlaneacion.get('fechaFinEstimada')?.invalid && formPlaneacion.get('fechaFinEstimada')?.touched" />
+      @if (formPlaneacion.get('fechaFinEstimada')?.invalid && formPlaneacion.get('fechaFinEstimada')?.touched) {
+          <p-message severity="error" size="small" variant="simple">La fecha fin estimada es requerida.</p-message>
+      }
+    </div>
+    <div class="col-6">
+      <p-select appendTo="body" fluid [options]="usuarios()" id="usuarioAsignado" placeholder="Usuario Asignado" formControlName="usuarioAsignado" [invalid]="formPlaneacion.get('usuarioAsignado')?.invalid && formPlaneacion.get('usuarioAsignado')?.touched" />
+      @if (formPlaneacion.get('usuarioAsignado')?.invalid && formPlaneacion.get('usuarioAsignado')?.touched) {
+          <p-message severity="error" size="small" variant="simple">El usuario asignado es requerido.</p-message>
+      }
+    </div>
+    <div class="col-6">
+      <p-select appendTo="body" fluid [options]="estados()" id="estado" placeholder="Estado" formControlName="estado" [invalid]="formPlaneacion.get('estado')?.invalid && formPlaneacion.get('estado')?.touched" />
+      @if (formPlaneacion.get('estado')?.invalid && formPlaneacion.get('estado')?.touched) {
+          <p-message severity="error" size="small" variant="simple">El estado es requerido.</p-message>
+      }
+    </div>
+  </div>
+  </form>
+  
+  <ng-template #footer>
+    <p-button label="Cancelar" [text]="true" severity="danger" (click)="handleHide()" />
+    <p-button label="Guardar" [outlined]="true" severity="secondary" (click)="crearPlaneacion()" />
+</ng-template>
+</p-dialog>

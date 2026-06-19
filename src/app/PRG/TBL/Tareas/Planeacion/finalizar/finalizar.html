@@ -1,0 +1,4 @@
+<p-toast />
+<p-confirmdialog />
+<p-button [styleClass]="tipo() === 'tarea' ? 'me-2' : 'd-none'" severity="danger" (click)="terminarTarea($event)" label="Terminar Tarea" icon="pi pi-trash" [disabled]="!id()"/>
+<p-button [styleClass]="tipo() === 'planeacion' ? 'me-2' : 'd-none'" severity="info" (click)="finalizarPlaneacion($event)" label="Finalizar Planeacion" icon="pi pi-check"/>

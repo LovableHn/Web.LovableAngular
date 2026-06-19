@@ -1,0 +1,331 @@
+/* ───────── Sidebar ───────── */
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.sidebar-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #f8fafc;
+  border-right: 1px solid var(--app-glass-border-light);
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+/* Modo oscuro */
+:host-context([data-bs-theme='dark']) .sidebar-container {
+  background: #09090b;
+  border-right: 1px solid var(--app-glass-border-dark);
+}
+
+/* ── Cabecera del sidebar (nombre de empresa) ── */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  padding: 0 1.25rem;
+  min-height: 52px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+}
+
+:host-context([data-bs-theme='dark']) .sidebar-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.company-name {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #e3332c;
+  user-select: none;
+}
+
+/* ── Área de navegación ── */
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sidebar-nav::-webkit-scrollbar {
+  width: 4px;
+}
+.sidebar-nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+.sidebar-nav::-webkit-scrollbar-thumb {
+  background: var(--bs-border-color);
+  border-radius: 2px;
+}
+
+/* ── Botón "Pantalla Principal" ── */
+::ng-deep .sidebar-nav > p-button {
+  width: 100%;
+  display: block;
+}
+
+::ng-deep .sidebar-nav > p-button > .p-button {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: var(--app-radius-md);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: var(--app-transition-fast);
+}
+
+::ng-deep .sidebar-nav > p-button > .p-button:hover {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.06) !important;
+  color: var(--p-primary-color, #6366f1) !important;
+}
+
+::ng-deep .sidebar-nav > p-button > .p-button .p-button-icon {
+  color: var(--p-primary-color, #6366f1);
+  font-size: 1rem;
+  transition: transform 0.2s ease;
+}
+
+::ng-deep .sidebar-nav > p-button > .p-button:hover .p-button-icon {
+  transform: scale(1.1);
+}
+
+/* Modo oscuro: botón pantalla principal */
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav > p-button > .p-button {
+  color: #94a3b8 !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav > p-button > .p-button:hover {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.1) !important;
+  color: var(--p-primary-contrast-color, #ffffff) !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav > p-button > .p-button .p-button-icon {
+  color: var(--p-primary-color, #a78bfa);
+}
+
+/* ── PanelMenu global ── */
+::ng-deep .sidebar-nav p-panelmenu {
+  display: block;
+  width: 100%;
+}
+
+/* Cabecera de cada panel (nivel 0) */
+::ng-deep .sidebar-nav .p-panelmenu-panel {
+  border: none;
+  background: transparent;
+  margin-bottom: 0.25rem;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-header {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-header-content {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* El enlace/botón dentro del header del panel */
+::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569 !important;
+  background: transparent !important;
+  border: none;
+  border-radius: var(--app-radius-md);
+  text-decoration: none !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  width: 100%;
+  cursor: pointer;
+  transition: var(--app-transition-fast);
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action:hover,
+::ng-deep .sidebar-nav .p-panelmenu-header:not(.p-disabled):hover .p-panelmenu-header-content,
+::ng-deep .sidebar-nav .p-panelmenu-header:not(.p-disabled):hover .p-panelmenu-header-content .p-panelmenu-header-action {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.06) !important;
+  color: var(--p-primary-color, #6366f1) !important;
+}
+
+/* Ícono del panel */
+::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action .p-menuitem-icon {
+  color: var(--p-primary-color, #6366f1);
+  font-size: 1rem;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action:hover .p-menuitem-icon {
+  transform: scale(1.1);
+}
+
+/* Flecha toggle del panel */
+::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action .p-submenu-icon {
+  margin-left: auto;
+  color: #64748b;
+  font-size: 0.75rem;
+  transition: transform 0.25s ease;
+}
+
+/* Modo oscuro: headers del panel */
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action {
+  color: #94a3b8 !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action:hover,
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-header:not(.p-disabled):hover .p-panelmenu-header-content,
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-header:not(.p-disabled):hover .p-panelmenu-header-content .p-panelmenu-header-action {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.1) !important;
+  color: var(--p-primary-contrast-color, #ffffff) !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action .p-menuitem-icon {
+  color: var(--p-primary-color, #a78bfa);
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-header-content .p-panelmenu-header-action .p-submenu-icon {
+  color: #475569;
+}
+
+/* ── Contenido (submenu) del panel ── */
+::ng-deep .sidebar-nav .p-panelmenu-content {
+  background: transparent !important;
+  border: none !important;
+  padding: 0.15rem 0 0.5rem 0;
+}
+
+/* UL dentro del panel → Línea guía vertical muy elegante */
+::ng-deep .sidebar-nav .p-panelmenu-content ul {
+  padding-left: 0 !important;
+  margin: 0 0 0 1.25rem;
+  list-style: none;
+  border-left: 1.5px solid rgba(203, 213, 225, 0.5);
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content ul {
+  border-left: 1.5px solid rgba(51, 65, 85, 0.4);
+}
+
+/* Items del submenu */
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem {
+  border-radius: 0;
+  position: relative;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-content {
+  background: transparent !important;
+  border: none;
+  transition: var(--app-transition-fast);
+}
+
+/* Hover sobre el contenedor del item */
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem:not(.p-disabled) > .p-menuitem-content:hover,
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem:not(.p-disabled).p-focus > .p-menuitem-content {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.05) !important;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.45rem 1rem 0.45rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #64748b !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  border-radius: 0 6px 6px 0;
+  transition: var(--app-transition-fast);
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link:hover,
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link.p-focus,
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link:focus {
+  color: var(--p-primary-color, #6366f1) !important;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link .p-menuitem-icon {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link:hover .p-menuitem-icon {
+  color: var(--p-primary-color, #6366f1);
+  transform: translateX(2px);
+}
+
+/* Modo oscuro: items del submenu */
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link {
+  color: #64748b !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link:hover,
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem:not(.p-disabled) > .p-menuitem-content:hover,
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem:not(.p-disabled).p-focus > .p-menuitem-content {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.08) !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link:hover {
+  color: var(--p-primary-color, #a78bfa) !important;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link:hover .p-menuitem-icon {
+  color: var(--p-primary-color, #a78bfa);
+}
+
+/* Item activo / seleccionado – Modo claro */
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link.p-menuitem-link-active,
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem.p-highlight > .p-menuitem-content > .p-menuitem-link {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.08) !important;
+  color: var(--p-primary-color, #6366f1) !important;
+  font-weight: 600;
+  border-left: 2px solid var(--p-primary-color, #6366f1);
+  margin-left: -1.5px;
+}
+
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link.p-menuitem-link-active .p-menuitem-icon,
+::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem.p-highlight > .p-menuitem-content > .p-menuitem-link .p-menuitem-icon {
+  color: var(--p-primary-color, #6366f1);
+}
+
+/* Item activo / seleccionado – Modo oscuro */
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link.p-menuitem-link-active,
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem.p-highlight > .p-menuitem-content > .p-menuitem-link {
+  background: rgba(var(--p-primary-color-rgb, 99, 102, 241), 0.12) !important;
+  color: var(--p-primary-color, #a78bfa) !important;
+  font-weight: 600;
+  border-left: 2px solid var(--p-primary-color, #a78bfa);
+  margin-left: -1.5px;
+}
+
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem-link.p-menuitem-link-active .p-menuitem-icon,
+:host-context([data-bs-theme='dark']) ::ng-deep .sidebar-nav .p-panelmenu-content .p-menuitem.p-highlight > .p-menuitem-content > .p-menuitem-link .p-menuitem-icon {
+  color: var(--p-primary-color, #a78bfa);
+}

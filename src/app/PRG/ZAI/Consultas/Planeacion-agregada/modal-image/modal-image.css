@@ -1,0 +1,83 @@
+:host {
+  display: block;
+}
+
+.dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dialog-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.modal-content {
+  padding: 1rem 0;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-container,
+.error-container,
+.no-images-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+}
+
+.error-container {
+  color: #dc2626;
+}
+
+.carousel-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.carousel-image {
+  max-width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+::ng-deep .image-modal-dialog .p-dialog-content {
+  padding: 1.5rem;
+}
+
+::ng-deep .image-modal-dialog .p-carousel .p-carousel-content .p-carousel-prev,
+::ng-deep .image-modal-dialog .p-carousel .p-carousel-content .p-carousel-next {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  transition: background-color 0.2s;
+}
+
+::ng-deep .image-modal-dialog .p-carousel .p-carousel-content .p-carousel-prev:hover,
+::ng-deep .image-modal-dialog .p-carousel .p-carousel-content .p-carousel-next:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+::ng-deep .image-modal-dialog .p-carousel-indicators {
+  padding: 1rem 0;
+}
+
+::ng-deep .image-modal-dialog .p-carousel-indicator button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 0.25rem;
+}
+

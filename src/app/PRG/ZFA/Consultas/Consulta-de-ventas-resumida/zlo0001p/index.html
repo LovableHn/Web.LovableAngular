@@ -1,0 +1,114 @@
+<p-card>
+  <ng-template #header>
+    <p-breadcrumb [model]="breadcrumbItems()" [style]="{'padding': '10px'}"></p-breadcrumb>
+  </ng-template>
+
+  <div class="d-flex justify-content-between align-items-center">
+    <h3 class="mt-2 text-center text-md-start">Consulta de ventas resumidas - Tiendas (ZLO0001P)</h3>
+  </div>
+
+  <!-- Filtros Superiores (Compañía, Fecha, Opciones de Reporte) -->
+  <div class="row align-items-center g-3 mb-4 mt-2">
+    <div class="col-12 col-md-4">
+      <label class="form-label fw-bold">Compañía:</label>
+      <select class="form-select" [ngModel]="compFiltro()" (ngModelChange)="compFiltro.set($event); onFiltroChange()">
+        <option [value]="0">Todas las compañías</option>
+        @for (cia of companias(); track cia.COMCOD) {
+        <option [value]="cia.COMCOD">{{ cia.COMDES }}</option>
+        }
+      </select>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <label class="form-label fw-bold">Hasta la fecha:</label>
+      <input type="date" class="form-control" [ngModel]="fechaFiltroInput()"
+        (ngModelChange)="fechaFiltroInput.set($event); onFechaChange($event)">
+    </div>
+
+    <div class="col-12 mt-4 text-center text-md-start">
+      <p-selectButton [options]="tipoOpciones" [ngModel]="tipoReporte()"
+        (ngModelChange)="tipoReporte.set($event); onFiltroChange()" optionLabel="label"
+        optionValue="value"></p-selectButton>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Simulador de Tabs "Día y Mes", "Anual", "Promedios" -->
+  <div class="row align-items-center mb-3">
+    <div class="col-12">
+      <p-selectButton [options]="tabOpciones" [ngModel]="tabSeleccionado()"
+        (ngModelChange)="tabSeleccionado.set($event); onTabChange()" optionLabel="label" optionValue="value">
+      </p-selectButton>
+    </div>
+  </div>
+
+  <!-- GRID MAESTRO FUSIONADO -->
+  <div class="mt-4">
+    <p-table #dt [value]="dataSourceMerged()" [paginator]="true" [rows]="100" [rowsPerPageOptions]="[50, 100, 200]"
+      [scrollable]="true" selectionMode="single" (onRowSelect)="onRowSelect($event)" [loading]="isSearching()"
+      stripedRows scrollHeight="500px" [globalFilterFields]="['COMDES']">
+
+      <ng-template pTemplate="caption">
+        <div class="row align-items-end g-2">
+          <div class="col-auto me-auto">
+            <app-export-excel class="ms-2" [data]="dataExcel()"></app-export-excel>
+          </div>
+          <div class="col-auto">
+            <p-iconField iconPosition="left">
+              <p-inputIcon styleClass="pi pi-search" />
+              <input pInputText type="text" #txtSearch (input)="dt.filterGlobal(txtSearch.value, 'contains')"
+                placeholder="Buscar punto de venta..." />
+            </p-iconField>
+          </div>
+        </div>
+      </ng-template>
+
+      <ng-template pTemplate="header">
+        <tr>
+          @for (col of columnasSeleccionadas; track col.field) {
+          <th [ngClass]="col.class">{{ col.header }}</th>
+          }
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-element>
+        <tr [ngClass]="{'total-row fw-bold': isTotalRow(element)}" [pSelectableRow]="element">
+          @for (col of columnasSeleccionadas; track col.field) {
+          <td [ngClass]="col.class">
+            @if (col.field !== 'COMDES' && col.field !== 'MON' && col.field !== 'ID') {
+            <span [ngClass]="getClassForValue(element[col.field] || 0)">
+              @if(tipoReporte() === 3) { $ }
+              @else if(tipoReporte() === 4) { {{element.MON}} }
+              {{ (element[col.field] || 0) | formatNumberTable }}
+              @if(col.field.includes('VARIA') || col.header.includes('Crecimiento')) { % }
+            </span>
+            } @else {
+            <span>{{ element[col.field] }}</span>
+            }
+          </td>
+          }
+        </tr>
+      </ng-template>
+
+      <!-- Mensaje cuando está vacío -->
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td [colSpan]="columnasSeleccionadas.length" class="text-center py-5">
+            @if(isSearching()) {
+            Cargando datos del servidor...
+            } @else {
+            No se encontraron registros para los filtros seleccionados.
+            }
+          </td>
+        </tr>
+      </ng-template>
+    </p-table>
+
+    <div class="mt-2 text-muted">
+      <small><b>Nota:</b> Seleccione una fila haciendo clic para invocar el análisis (ZLO0001PA).</small>
+    </div>
+
+  </div>
+
+</p-card>
